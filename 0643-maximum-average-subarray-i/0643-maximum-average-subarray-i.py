@@ -14,7 +14,7 @@ class Solution:
             if(windowend>=k-1):
                 #we are **AUTOMATICALLY** returning the window average once we hit the window size of k
                 #and pushing to the output array
-                result=max(result,sum/k)
+                result=max(result,sum)
 
                 #subtracting the element going out
                 sum-=nums[windowstart]
@@ -23,4 +23,4 @@ class Solution:
 
                 #adding the element coming in, in the outer/previous loop
                 #and repeating this process until we hit the end of the array   
-        return result
+        return result/k
