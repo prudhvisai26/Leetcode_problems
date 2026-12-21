@@ -1,4 +1,70 @@
-A collection of LeetCode questions to ace the coding interview! - Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
+# 🚀 LeetCode Interview Preparation
+
+A collection of LeetCode solutions, DSA patterns, Python implementations,
+complexity analysis, dry runs and interview revision notes.
+
+## 📚 DSA Pattern Cheat Sheets
+
+| # | Pattern | Revision Notes | Status |
+|---|---|---|---|
+| 01 | Sliding Window | [📖 Read Notes](./SlidingWindow.md) | ✅ Completed |
+| 02 | Two Pointers | [📖 Read Notes](./Two-Pointers.md) | ✅ Completed |
+| 03 | Fast & Slow Pointers | Coming Soon | ⏳ Pending |
+| 04 | Merge Intervals | Coming Soon | ⏳ Pending |
+| 05 | Cyclic Sort | Coming Soon | ⏳ Pending |
+| 06 | Linked List Reversal | Coming Soon | ⏳ Pending |
+| 07 | Tree BFS | Coming Soon | ⏳ Pending |
+| 08 | Tree DFS | Coming Soon | ⏳ Pending |
+| 09 | Two Heaps | Coming Soon | ⏳ Pending |
+| 10 | Subsets & Backtracking | Coming Soon | ⏳ Pending |
+| 11 | Modified Binary Search | Coming Soon | ⏳ Pending |
+| 12 | Bitwise XOR | Coming Soon | ⏳ Pending |
+| 13 | Top K Elements | Coming Soon | ⏳ Pending |
+| 14 | K-Way Merge | Coming Soon | ⏳ Pending |
+| 15 | 0/1 Knapsack | Coming Soon | ⏳ Pending |
+| 16 | Topological Sort | Coming Soon | ⏳ Pending |
+
+## 🎯 Additional DSA Topics
+
+- [ ] Arrays and Hashing
+- [ ] Prefix Sum
+- [ ] Stack and Monotonic Stack
+- [ ] Graph BFS and DFS
+- [ ] Grid and Multi-source BFS
+- [ ] Union-Find
+- [ ] Dijkstra's Algorithm
+- [ ] Minimum Spanning Tree
+- [ ] Dynamic Programming
+- [ ] Greedy Algorithms
+- [ ] Tries
+
+## 📝 Solution Format
+
+Each documented problem includes:
+
+- Brute-force approach
+- Optimal approach
+- Python implementation
+- Step-by-step dry run
+- Time and space complexity
+- Key takeaways and interview follow-ups
+
+## 🛠️ Languages
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+## 📖 Resources
+
+- [LeetCode](https://leetcode.com/)
+- [NeetCode](https://neetcode.io/)
+- [DSA Coding Patterns](https://github.com/Chanda-Abdul/Several-Coding-Patterns-for-Solving-Data-Structures-and-Algorithms-Problems-during-Interviews)
+
+---
+
+## 💻 Problem Solutions
+
+Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0).
+
 <!---LeetCode Topics Start-->
 # LeetCode Topics
 ## Hash Table
