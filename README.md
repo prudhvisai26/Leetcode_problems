@@ -93,6 +93,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0141-linked-list-cycle](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0142-linked-list-cycle-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0287-find-the-duplicate-number](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0287-find-the-duplicate-number) |
 ## Array
 |  |
 | ------- |
@@ -101,10 +102,12 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0042-trapping-rain-water](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0075-sort-colors) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0287-find-the-duplicate-number](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0287-find-the-duplicate-number) |
 ## Binary Search
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0287-find-the-duplicate-number](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0287-find-the-duplicate-number) |
 ## Sorting
 |  |
 | ------- |
@@ -144,4 +147,13 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | ------- |
 | [0141-linked-list-cycle](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0142-linked-list-cycle-ii) |
+| [0287-find-the-duplicate-number](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0287-find-the-duplicate-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0287-find-the-duplicate-number) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
