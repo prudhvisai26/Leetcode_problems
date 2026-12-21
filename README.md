@@ -72,6 +72,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | ------- |
 | [0076-minimum-window-substring](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0076-minimum-window-substring) |
 | [0141-linked-list-cycle](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0142-linked-list-cycle-ii) |
 ## String
 |  |
 | ------- |
@@ -90,6 +91,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0075-sort-colors](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0142-linked-list-cycle-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 ## Array
 |  |
@@ -136,8 +138,10 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0142-linked-list-cycle-ii) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0142-linked-list-cycle-ii) |
 <!---LeetCode Topics End-->
