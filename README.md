@@ -9,7 +9,7 @@ complexity analysis, dry runs and interview revision notes.
 |---|---|---|---|
 | 01 | Sliding Window | [📖 Read Notes](./SlidingWindow.md) | ✅ Completed |
 | 02 | Two Pointers | [📖 Read Notes](./Two-Pointers.md) | ✅ Completed |
-| 03 | Fast & Slow Pointers | Coming Soon | ⏳ Pending |
+| 03 | Fast & Slow Pointers | [📖 Read Notes](./Fast-and-Slow-Pointers.md) | ✅ Completed |
 | 04 | Merge Intervals | Coming Soon | ⏳ Pending |
 | 05 | Cyclic Sort | Coming Soon | ⏳ Pending |
 | 06 | Linked List Reversal | Coming Soon | ⏳ Pending |
