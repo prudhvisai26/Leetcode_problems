@@ -108,6 +108,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0075-sort-colors](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0075-sort-colors) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0287-find-the-duplicate-number](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0287-find-the-duplicate-number) |
+| [0435-non-overlapping-intervals](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0435-non-overlapping-intervals) |
 | [0457-circular-array-loop](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0457-circular-array-loop) |
 | [0986-interval-list-intersections](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0986-interval-list-intersections) |
 ## Binary Search
@@ -120,10 +121,12 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | ------- |
 | [0015-3sum](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0075-sort-colors) |
+| [0435-non-overlapping-intervals](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0435-non-overlapping-intervals) |
 ## Greedy
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0011-container-with-most-water) |
+| [0435-non-overlapping-intervals](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0435-non-overlapping-intervals) |
 ## Quicksort
 |  |
 | ------- |
@@ -136,6 +139,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0042-trapping-rain-water) |
+| [0435-non-overlapping-intervals](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0435-non-overlapping-intervals) |
 ## Stack
 |  |
 | ------- |
