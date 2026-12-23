@@ -72,6 +72,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | ------- |
 | [0049-group-anagrams](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0076-minimum-window-substring) |
+| [0128-longest-consecutive-sequence](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0142-linked-list-cycle-ii) |
 | [0457-circular-array-loop](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0457-circular-array-loop) |
@@ -109,6 +110,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0049-group-anagrams](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0049-group-anagrams) |
 | [0057-insert-interval](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0057-insert-interval) |
 | [0075-sort-colors](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0075-sort-colors) |
+| [0128-longest-consecutive-sequence](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0128-longest-consecutive-sequence) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0287-find-the-duplicate-number](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0287-find-the-duplicate-number) |
 | [0435-non-overlapping-intervals](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0435-non-overlapping-intervals) |
@@ -182,4 +184,8 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 |  |
 | ------- |
 | [0986-interval-list-intersections](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0986-interval-list-intersections) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
