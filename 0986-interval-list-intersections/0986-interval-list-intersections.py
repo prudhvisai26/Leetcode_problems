@@ -66,16 +66,14 @@ SC: O(1) excluding output, O(M + N) including output.
 """
 
 class Solution:
-    def intervalIntersection(self, firstList: list[list[int]],
-                             secondList: list[list[int]]) -> list[list[int]]:
+    def intervalIntersection(self, firstList: list[list[int]], secondList: list[list[int]]) -> list[list[int]]:
         i, j = 0, 0
         result = []
 
         while i < len(firstList) and j < len(secondList):
 
             # Check whether both intervals overlap
-            if (firstList[i][1] >= secondList[j][0] and
-                secondList[j][1] >= firstList[i][0]):
+            if (firstList[i][1] >= secondList[j][0] and secondList[j][1] >= firstList[i][0]):
 
                 # Calculate common boundaries
                 A = max(firstList[i][0], secondList[j][0])
