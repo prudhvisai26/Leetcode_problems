@@ -97,6 +97,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0287-find-the-duplicate-number](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0287-find-the-duplicate-number) |
 | [0457-circular-array-loop](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0457-circular-array-loop) |
+| [0986-interval-list-intersections](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0986-interval-list-intersections) |
 ## Array
 |  |
 | ------- |
@@ -108,6 +109,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0287-find-the-duplicate-number](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0287-find-the-duplicate-number) |
 | [0457-circular-array-loop](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0457-circular-array-loop) |
+| [0986-interval-list-intersections](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0986-interval-list-intersections) |
 ## Binary Search
 |  |
 | ------- |
@@ -168,4 +170,8 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 |  |
 | ------- |
 | [0143-reorder-list](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0143-reorder-list) |
+## Sweep Line
+|  |
+| ------- |
+| [0986-interval-list-intersections](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0986-interval-list-intersections) |
 <!---LeetCode Topics End-->
