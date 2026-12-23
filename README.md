@@ -70,6 +70,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 ## Hash Table
 |  |
 | ------- |
+| [0036-valid-sudoku](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0076-minimum-window-substring) |
 | [0128-longest-consecutive-sequence](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0128-longest-consecutive-sequence) |
@@ -107,6 +108,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | ------- |
 | [0011-container-with-most-water](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0015-3sum) |
+| [0036-valid-sudoku](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0036-valid-sudoku) |
 | [0042-trapping-rain-water](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0049-group-anagrams) |
 | [0057-insert-interval](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0057-insert-interval) |
@@ -207,4 +209,8 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 |  |
 | ------- |
 | [0380-insert-delete-getrandom-o1](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0380-insert-delete-getrandom-o1) |
+## Matrix
+|  |
+| ------- |
+| [0036-valid-sudoku](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0036-valid-sudoku) |
 <!---LeetCode Topics End-->
