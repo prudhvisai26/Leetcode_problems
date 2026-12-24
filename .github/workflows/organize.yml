@@ -1,38 +1,56 @@
-name: Organize LeetCode Solutions
+name: Organize LeetCode on main
 
 on:
   push:
-    branches:
-      - main
+    branches: [main]
 
   workflow_dispatch:
+    inputs:
+      apply:
+        description: Apply changes to main this time
+        type: boolean
+        default: false
 
 permissions:
   contents: write
 
 concurrency:
-  group: leetcode-organized
+  group: leetcode-main
   cancel-in-progress: false
 
 jobs:
   organize:
-    name: Organize LeetCode Problems
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 10
 
     steps:
-      - name: Checkout repository
+      - name: Allow time for LeetHub uploads
+        if: github.event_name == 'push'
+        run: sleep 60
+
+      - name: Checkout main branch
         uses: actions/checkout@v4
         with:
           ref: main
-          fetch-depth: 0
 
-      - name: Configure Git
+      - name: Stage and preview
         run: |
+          python3 .github/scripts/organize.py
+          git diff --cached --stat
+          git diff --cached -- README.md
+
+      - name: Publish
+        if: inputs.apply || (github.event_name == 'push' && vars.LEETCODE_AUTO == 'true')
+        run: |
+          if git diff --cached --quiet; then
+            echo "Everything is already organized."
+            exit 0
+          fi
+
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-      - name: Organize solutions and generate README
-        run: |
-          python3 .github/scripts/organize.py
+          git commit -m "Organize LeetCode solutions by topic"
+
+          git push origin HEAD:refs/heads/main
