@@ -1,6 +1,6 @@
 """
 LC 560 - Subarray Sum Equals K
-Pattern: Prefix Sum + HashMap
+Prefix Sum + HashMap
 Difficulty: Medium
 
 BRUTE FORCE:
