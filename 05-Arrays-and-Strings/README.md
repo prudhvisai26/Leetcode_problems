@@ -1931,26 +1931,4 @@ key can require additional time.
 > Seeing nested loops? Count total operations before
 > concluding that the complexity is quadratic.
 
----
 
-# Part 2 — Prefix Sum and Difference Array
-
-Coming Soon.
-
----
-
-# Part 3 — Kadane's Algorithm
-
-Coming Soon.
-
----
-
-# Part 4 — Matrix Manipulation
-
-Coming Soon.
-
----
-
-# Part 5 — String Manipulation and Parsing
-
-Coming Soon.
