@@ -2,7 +2,7 @@
 
 ## 📊 DSA Progress Tracker
 
-**Total Problems Solved: 55**
+**Total Problems Solved: 56**
 
 | Pattern | Topic | Problems Solved | Solutions | Notes |
 |---|---|---:|---|---|
@@ -14,7 +14,7 @@
 | 06 | Linked Lists | 2 | [View Solutions](./06-Linked-Lists/) | [📖 Read Notes](./06-Linked-Lists/README.md) |
 | 07 | Stack and Monotonic Stack | 7 | [View Solutions](./07-Stack/) | [📖 Read Notes](./07-Stack/README.md) |
 | 08 | Binary Search | 8 | [View Solutions](./08-Binary-Search/) | [📖 Read Notes](./08-Binary-Search/README.md) |
-| 09 | Queue and Monotonic Deque | 0 | [View Solutions](./09-Queue-and-Deque/) | Coming Soon |
+| 09 | Queue and Monotonic Deque | 1 | [View Solutions](./09-Queue-and-Deque/) | Coming Soon |
 | 10 | Binary Trees | 0 | [View Solutions](./10-Binary-Trees/) | Coming Soon |
 | 11 | Binary Search Trees | 0 | [View Solutions](./11-Binary-Search-Trees/) | Coming Soon |
 | 12 | Tries | 0 | [View Solutions](./12-Tries/) | Coming Soon |
@@ -148,6 +148,15 @@
 </details>
 
 <details>
+<summary><b>09. Queue and Monotonic Deque (1 Problems)</b></summary>
+
+| # | Problem | Solution |
+|---:|---|---|
+| 622 | [Design Circular Queue](https://leetcode.com/problems/design-circular-queue/) | [💻 Code](./09-Queue-and-Deque/0622-design-circular-queue/) |
+
+</details>
+
+<details>
 <summary><b>13. Graphs, BFS and DFS (2 Problems)</b></summary>
 
 | # | Problem | Solution |
@@ -259,7 +268,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0238-product-of-array-except-self](./05-Arrays-and-Strings/0238-product-of-array-except-self) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/prudhvisai26/Leetcode_problems/tree/master/05-Arrays-and-Strings/3964-minimum-lights-to-illuminate-a-road) |
 | [0380-insert-delete-getrandom-o1](./22-Design/0380-insert-delete-getrandom-o1) |
-| [0622-design-circular-queue](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0622-design-circular-queue) |
+| [0622-design-circular-queue](https://github.com/prudhvisai26/Leetcode_problems/tree/master/09-Queue-and-Deque/0622-design-circular-queue) |
 ## Binary Search
 |  |
 | ------- |
@@ -305,7 +314,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0141-linked-list-cycle](./03-Fast-and-Slow-Pointers/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](./03-Fast-and-Slow-Pointers/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](./03-Fast-and-Slow-Pointers/0143-reorder-list) |
-| [0622-design-circular-queue](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0622-design-circular-queue) |
+| [0622-design-circular-queue](https://github.com/prudhvisai26/Leetcode_problems/tree/master/09-Queue-and-Deque/0622-design-circular-queue) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -346,7 +355,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 |  |
 | ------- |
 | [0380-insert-delete-getrandom-o1](./22-Design/0380-insert-delete-getrandom-o1) |
-| [0622-design-circular-queue](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0622-design-circular-queue) |
+| [0622-design-circular-queue](https://github.com/prudhvisai26/Leetcode_problems/tree/master/09-Queue-and-Deque/0622-design-circular-queue) |
 ## Randomized
 |  |
 | ------- |
@@ -358,5 +367,5 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 ## Queue
 |  |
 | ------- |
-| [0622-design-circular-queue](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0622-design-circular-queue) |
+| [0622-design-circular-queue](https://github.com/prudhvisai26/Leetcode_problems/tree/master/09-Queue-and-Deque/0622-design-circular-queue) |
 <!---LeetCode Topics End-->
