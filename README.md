@@ -206,20 +206,20 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 ## Hash Table
 |  |
 | ------- |
-| [0036-valid-sudoku](./05-Arrays-and-Strings/0036-valid-sudoku) |
-| [0049-group-anagrams](./05-Arrays-and-Strings/0049-group-anagrams) |
 | [0076-minimum-window-substring](./01-Sliding-Window/0076-minimum-window-substring) |
-| [0128-longest-consecutive-sequence](./05-Arrays-and-Strings/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](./03-Fast-and-Slow-Pointers/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](./03-Fast-and-Slow-Pointers/0142-linked-list-cycle-ii) |
-| [0380-insert-delete-getrandom-o1](./22-Design/0380-insert-delete-getrandom-o1) |
 | [0457-circular-array-loop](./03-Fast-and-Slow-Pointers/0457-circular-array-loop) |
+| [0036-valid-sudoku](./05-Arrays-and-Strings/0036-valid-sudoku) |
+| [0049-group-anagrams](./05-Arrays-and-Strings/0049-group-anagrams) |
+| [0128-longest-consecutive-sequence](./05-Arrays-and-Strings/0128-longest-consecutive-sequence) |
+| [0380-insert-delete-getrandom-o1](./22-Design/0380-insert-delete-getrandom-o1) |
 ## String
 |  |
 | ------- |
-| [0049-group-anagrams](./05-Arrays-and-Strings/0049-group-anagrams) |
 | [0076-minimum-window-substring](./01-Sliding-Window/0076-minimum-window-substring) |
 | [0125-valid-palindrome](./02-Two-Pointers/0125-valid-palindrome) |
+| [0049-group-anagrams](./05-Arrays-and-Strings/0049-group-anagrams) |
 ## Sliding Window
 |  |
 | ------- |
@@ -232,10 +232,10 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0042-trapping-rain-water](./02-Two-Pointers/0042-trapping-rain-water) |
 | [0075-sort-colors](./02-Two-Pointers/0075-sort-colors) |
 | [0125-valid-palindrome](./02-Two-Pointers/0125-valid-palindrome) |
+| [0167-two-sum-ii-input-array-is-sorted](./02-Two-Pointers/0167-two-sum-ii-input-array-is-sorted) |
 | [0141-linked-list-cycle](./03-Fast-and-Slow-Pointers/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](./03-Fast-and-Slow-Pointers/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](./03-Fast-and-Slow-Pointers/0143-reorder-list) |
-| [0167-two-sum-ii-input-array-is-sorted](./02-Two-Pointers/0167-two-sum-ii-input-array-is-sorted) |
 | [0287-find-the-duplicate-number](./03-Fast-and-Slow-Pointers/0287-find-the-duplicate-number) |
 | [0457-circular-array-loop](./03-Fast-and-Slow-Pointers/0457-circular-array-loop) |
 | [0986-interval-list-intersections](./04-Merge-Intervals/0986-interval-list-intersections) |
@@ -244,19 +244,20 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | ------- |
 | [0011-container-with-most-water](./02-Two-Pointers/0011-container-with-most-water) |
 | [0015-3sum](./02-Two-Pointers/0015-3sum) |
-| [0036-valid-sudoku](./05-Arrays-and-Strings/0036-valid-sudoku) |
 | [0042-trapping-rain-water](./02-Two-Pointers/0042-trapping-rain-water) |
-| [0049-group-anagrams](./05-Arrays-and-Strings/0049-group-anagrams) |
-| [0057-insert-interval](./04-Merge-Intervals/0057-insert-interval) |
 | [0075-sort-colors](./02-Two-Pointers/0075-sort-colors) |
-| [0128-longest-consecutive-sequence](./05-Arrays-and-Strings/0128-longest-consecutive-sequence) |
 | [0167-two-sum-ii-input-array-is-sorted](./02-Two-Pointers/0167-two-sum-ii-input-array-is-sorted) |
-| [0238-product-of-array-except-self](./05-Arrays-and-Strings/0238-product-of-array-except-self) |
 | [0287-find-the-duplicate-number](./03-Fast-and-Slow-Pointers/0287-find-the-duplicate-number) |
-| [0380-insert-delete-getrandom-o1](./22-Design/0380-insert-delete-getrandom-o1) |
-| [0435-non-overlapping-intervals](./04-Merge-Intervals/0435-non-overlapping-intervals) |
 | [0457-circular-array-loop](./03-Fast-and-Slow-Pointers/0457-circular-array-loop) |
+| [0057-insert-interval](./04-Merge-Intervals/0057-insert-interval) |
+| [0435-non-overlapping-intervals](./04-Merge-Intervals/0435-non-overlapping-intervals) |
 | [0986-interval-list-intersections](./04-Merge-Intervals/0986-interval-list-intersections) |
+| [0036-valid-sudoku](./05-Arrays-and-Strings/0036-valid-sudoku) |
+| [0049-group-anagrams](./05-Arrays-and-Strings/0049-group-anagrams) |
+| [0128-longest-consecutive-sequence](./05-Arrays-and-Strings/0128-longest-consecutive-sequence) |
+| [0238-product-of-array-except-self](./05-Arrays-and-Strings/0238-product-of-array-except-self) |
+| [0380-insert-delete-getrandom-o1](./22-Design/0380-insert-delete-getrandom-o1) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/prudhvisai26/Leetcode_problems/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Binary Search
 |  |
 | ------- |
@@ -266,9 +267,9 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 |  |
 | ------- |
 | [0015-3sum](./02-Two-Pointers/0015-3sum) |
-| [0049-group-anagrams](./05-Arrays-and-Strings/0049-group-anagrams) |
 | [0075-sort-colors](./02-Two-Pointers/0075-sort-colors) |
 | [0435-non-overlapping-intervals](./04-Merge-Intervals/0435-non-overlapping-intervals) |
+| [0049-group-anagrams](./05-Arrays-and-Strings/0049-group-anagrams) |
 ## Greedy
 |  |
 | ------- |
@@ -333,6 +334,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 |  |
 | ------- |
 | [0238-product-of-array-except-self](./05-Arrays-and-Strings/0238-product-of-array-except-self) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/prudhvisai26/Leetcode_problems/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Math
 |  |
 | ------- |
