@@ -257,8 +257,9 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0049-group-anagrams](./05-Arrays-and-Strings/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](./05-Arrays-and-Strings/0128-longest-consecutive-sequence) |
 | [0238-product-of-array-except-self](./05-Arrays-and-Strings/0238-product-of-array-except-self) |
-| [0380-insert-delete-getrandom-o1](./22-Design/0380-insert-delete-getrandom-o1) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/prudhvisai26/Leetcode_problems/tree/master/05-Arrays-and-Strings/3964-minimum-lights-to-illuminate-a-road) |
+| [0380-insert-delete-getrandom-o1](./22-Design/0380-insert-delete-getrandom-o1) |
+| [0622-design-circular-queue](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0622-design-circular-queue) |
 ## Binary Search
 |  |
 | ------- |
@@ -304,6 +305,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0141-linked-list-cycle](./03-Fast-and-Slow-Pointers/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](./03-Fast-and-Slow-Pointers/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](./03-Fast-and-Slow-Pointers/0143-reorder-list) |
+| [0622-design-circular-queue](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0622-design-circular-queue) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -344,6 +346,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 |  |
 | ------- |
 | [0380-insert-delete-getrandom-o1](./22-Design/0380-insert-delete-getrandom-o1) |
+| [0622-design-circular-queue](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0622-design-circular-queue) |
 ## Randomized
 |  |
 | ------- |
@@ -352,4 +355,8 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 |  |
 | ------- |
 | [0036-valid-sudoku](./05-Arrays-and-Strings/0036-valid-sudoku) |
+## Queue
+|  |
+| ------- |
+| [0622-design-circular-queue](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0622-design-circular-queue) |
 <!---LeetCode Topics End-->
