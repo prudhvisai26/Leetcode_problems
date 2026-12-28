@@ -275,8 +275,8 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/prudhvisai26/Leetcode_problems/tree/master/05-Arrays-and-Strings/3964-minimum-lights-to-illuminate-a-road) |
 | [0622-design-circular-queue](https://github.com/prudhvisai26/Leetcode_problems/tree/master/09-Queue-and-Deque/0622-design-circular-queue) |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/prudhvisai26/Leetcode_problems/tree/master/09-Queue-and-Deque/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
-| [0380-insert-delete-getrandom-o1](./22-Design/0380-insert-delete-getrandom-o1) |
 | [0239-sliding-window-maximum](https://github.com/prudhvisai26/Leetcode_problems/tree/master/09-Queue-and-Deque/0239-sliding-window-maximum) |
+| [0380-insert-delete-getrandom-o1](./22-Design/0380-insert-delete-getrandom-o1) |
 ## Binary Search
 |  |
 | ------- |
@@ -398,4 +398,16 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/prudhvisai26/Leetcode_problems/tree/master/09-Queue-and-Deque/0239-sliding-window-maximum) |
+## Tree
+|  |
+| ------- |
+| [0102-binary-tree-level-order-traversal](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0102-binary-tree-level-order-traversal) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0102-binary-tree-level-order-traversal](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0102-binary-tree-level-order-traversal) |
+## Binary Tree
+|  |
+| ------- |
+| [0102-binary-tree-level-order-traversal](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0102-binary-tree-level-order-traversal) |
 <!---LeetCode Topics End-->
