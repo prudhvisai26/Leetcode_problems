@@ -2,7 +2,7 @@
 
 ## 📊 DSA Progress Tracker
 
-**Total Problems Solved: 56**
+**Total Problems Solved: 57**
 
 | Pattern | Topic | Problems Solved | Solutions | Notes |
 |---|---|---:|---|---|
@@ -14,7 +14,7 @@
 | 06 | Linked Lists | 2 | [View Solutions](./06-Linked-Lists/) | [📖 Read Notes](./06-Linked-Lists/README.md) |
 | 07 | Stack and Monotonic Stack | 7 | [View Solutions](./07-Stack/) | [📖 Read Notes](./07-Stack/README.md) |
 | 08 | Binary Search | 8 | [View Solutions](./08-Binary-Search/) | [📖 Read Notes](./08-Binary-Search/README.md) |
-| 09 | Queue and Monotonic Deque | 1 | [View Solutions](./09-Queue-and-Deque/) | Coming Soon |
+| 09 | Queue and Monotonic Deque | 2 | [View Solutions](./09-Queue-and-Deque/) | Coming Soon |
 | 10 | Binary Trees | 0 | [View Solutions](./10-Binary-Trees/) | Coming Soon |
 | 11 | Binary Search Trees | 0 | [View Solutions](./11-Binary-Search-Trees/) | Coming Soon |
 | 12 | Tries | 0 | [View Solutions](./12-Tries/) | Coming Soon |
@@ -148,11 +148,12 @@
 </details>
 
 <details>
-<summary><b>09. Queue and Monotonic Deque (1 Problems)</b></summary>
+<summary><b>09. Queue and Monotonic Deque (2 Problems)</b></summary>
 
 | # | Problem | Solution |
 |---:|---|---|
 | 622 | [Design Circular Queue](https://leetcode.com/problems/design-circular-queue/) | [💻 Code](./09-Queue-and-Deque/0622-design-circular-queue/) |
+| 649 | [Dota2 Senate](https://leetcode.com/problems/dota2-senate/) | [💻 Code](./09-Queue-and-Deque/0649-dota2-senate/) |
 
 </details>
 
@@ -230,7 +231,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0076-minimum-window-substring](./01-Sliding-Window/0076-minimum-window-substring) |
 | [0125-valid-palindrome](./02-Two-Pointers/0125-valid-palindrome) |
 | [0049-group-anagrams](./05-Arrays-and-Strings/0049-group-anagrams) |
-| [0649-dota2-senate](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0649-dota2-senate) |
+| [0649-dota2-senate](https://github.com/prudhvisai26/Leetcode_problems/tree/master/09-Queue-and-Deque/0649-dota2-senate) |
 ## Sliding Window
 |  |
 | ------- |
@@ -287,7 +288,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | ------- |
 | [0011-container-with-most-water](./02-Two-Pointers/0011-container-with-most-water) |
 | [0435-non-overlapping-intervals](./04-Merge-Intervals/0435-non-overlapping-intervals) |
-| [0649-dota2-senate](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0649-dota2-senate) |
+| [0649-dota2-senate](https://github.com/prudhvisai26/Leetcode_problems/tree/master/09-Queue-and-Deque/0649-dota2-senate) |
 ## Quicksort
 |  |
 | ------- |
@@ -370,5 +371,5 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 |  |
 | ------- |
 | [0622-design-circular-queue](https://github.com/prudhvisai26/Leetcode_problems/tree/master/09-Queue-and-Deque/0622-design-circular-queue) |
-| [0649-dota2-senate](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0649-dota2-senate) |
+| [0649-dota2-senate](https://github.com/prudhvisai26/Leetcode_problems/tree/master/09-Queue-and-Deque/0649-dota2-senate) |
 <!---LeetCode Topics End-->
