@@ -230,6 +230,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0076-minimum-window-substring](./01-Sliding-Window/0076-minimum-window-substring) |
 | [0125-valid-palindrome](./02-Two-Pointers/0125-valid-palindrome) |
 | [0049-group-anagrams](./05-Arrays-and-Strings/0049-group-anagrams) |
+| [0649-dota2-senate](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0649-dota2-senate) |
 ## Sliding Window
 |  |
 | ------- |
@@ -267,8 +268,8 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0128-longest-consecutive-sequence](./05-Arrays-and-Strings/0128-longest-consecutive-sequence) |
 | [0238-product-of-array-except-self](./05-Arrays-and-Strings/0238-product-of-array-except-self) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/prudhvisai26/Leetcode_problems/tree/master/05-Arrays-and-Strings/3964-minimum-lights-to-illuminate-a-road) |
-| [0380-insert-delete-getrandom-o1](./22-Design/0380-insert-delete-getrandom-o1) |
 | [0622-design-circular-queue](https://github.com/prudhvisai26/Leetcode_problems/tree/master/09-Queue-and-Deque/0622-design-circular-queue) |
+| [0380-insert-delete-getrandom-o1](./22-Design/0380-insert-delete-getrandom-o1) |
 ## Binary Search
 |  |
 | ------- |
@@ -286,6 +287,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | ------- |
 | [0011-container-with-most-water](./02-Two-Pointers/0011-container-with-most-water) |
 | [0435-non-overlapping-intervals](./04-Merge-Intervals/0435-non-overlapping-intervals) |
+| [0649-dota2-senate](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0649-dota2-senate) |
 ## Quicksort
 |  |
 | ------- |
@@ -354,8 +356,8 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 ## Design
 |  |
 | ------- |
-| [0380-insert-delete-getrandom-o1](./22-Design/0380-insert-delete-getrandom-o1) |
 | [0622-design-circular-queue](https://github.com/prudhvisai26/Leetcode_problems/tree/master/09-Queue-and-Deque/0622-design-circular-queue) |
+| [0380-insert-delete-getrandom-o1](./22-Design/0380-insert-delete-getrandom-o1) |
 ## Randomized
 |  |
 | ------- |
@@ -368,4 +370,5 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 |  |
 | ------- |
 | [0622-design-circular-queue](https://github.com/prudhvisai26/Leetcode_problems/tree/master/09-Queue-and-Deque/0622-design-circular-queue) |
+| [0649-dota2-senate](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0649-dota2-senate) |
 <!---LeetCode Topics End-->
