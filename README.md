@@ -2,7 +2,7 @@
 
 ## 📊 DSA Progress Tracker
 
-**Total Problems Solved: 59**
+**Total Problems Solved: 60**
 
 | Pattern | Topic | Problems Solved | Solutions | Notes |
 |---|---|---:|---|---|
@@ -15,7 +15,7 @@
 | 07 | Stack and Monotonic Stack | 7 | [View Solutions](./07-Stack/) | [📖 Read Notes](./07-Stack/README.md) |
 | 08 | Binary Search | 8 | [View Solutions](./08-Binary-Search/) | [📖 Read Notes](./08-Binary-Search/README.md) |
 | 09 | Queue and Monotonic Deque | 4 | [View Solutions](./09-Queue-and-Deque/) | [📖 Read Notes](./09-Queue-and-Deque/README.md) |
-| 10 | Binary Trees | 0 | [View Solutions](./10-Binary-Trees/) | Coming Soon |
+| 10 | Binary Trees | 1 | [View Solutions](./10-Binary-Trees/) | Coming Soon |
 | 11 | Binary Search Trees | 0 | [View Solutions](./11-Binary-Search-Trees/) | Coming Soon |
 | 12 | Tries | 0 | [View Solutions](./12-Tries/) | Coming Soon |
 | 13 | Graphs, BFS and DFS | 2 | [View Solutions](./13-Graphs-BFS-and-DFS/) | Coming Soon |
@@ -156,6 +156,15 @@
 | 622 | [Design Circular Queue](https://leetcode.com/problems/design-circular-queue/) | [💻 Code](./09-Queue-and-Deque/0622-design-circular-queue/) |
 | 649 | [Dota2 Senate](https://leetcode.com/problems/dota2-senate/) | [💻 Code](./09-Queue-and-Deque/0649-dota2-senate/) |
 | 1438 | [Longest Continuous Subarray With Absolute Diff Less Than Or Equal To Limit](https://leetcode.com/problems/longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/) | [💻 Code](./09-Queue-and-Deque/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/) |
+
+</details>
+
+<details>
+<summary><b>10. Binary Trees (1 Problems)</b></summary>
+
+| # | Problem | Solution |
+|---:|---|---|
+| 102 | [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) | [💻 Code](./10-Binary-Trees/0102-binary-tree-level-order-traversal/) |
 
 </details>
 
@@ -401,13 +410,13 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 ## Tree
 |  |
 | ------- |
-| [0102-binary-tree-level-order-traversal](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0102-binary-tree-level-order-traversal) |
+| [0102-binary-tree-level-order-traversal](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0102-binary-tree-level-order-traversal) |
 ## Breadth-First Search
 |  |
 | ------- |
-| [0102-binary-tree-level-order-traversal](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0102-binary-tree-level-order-traversal) |
+| [0102-binary-tree-level-order-traversal](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0102-binary-tree-level-order-traversal) |
 ## Binary Tree
 |  |
 | ------- |
-| [0102-binary-tree-level-order-traversal](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0102-binary-tree-level-order-traversal) |
+| [0102-binary-tree-level-order-traversal](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0102-binary-tree-level-order-traversal) |
 <!---LeetCode Topics End-->
