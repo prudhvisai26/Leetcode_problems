@@ -2913,6 +2913,118 @@ def update_readme_links():
             print(f"Repair links: {destination}")
 
 
+def update_progress_table():
+    readme = read_text("README.md", RESULT)
+
+    counts = Counter(CLASSIFICATIONS.values())
+
+    lines = [
+        "## 📊 DSA Progress Tracker",
+        "",
+        f"**Total Problems Solved: {len(CLASSIFICATIONS)}**",
+        "",
+        "| Pattern | Topic | Problems Solved | Solutions | Notes |",
+        "|---|---|---:|---|---|",
+    ]
+
+    for number, folder in PATTERNS.items():
+        count = counts[folder]
+        title = PATTERN_TITLES[number]
+
+        solutions = f"[View Solutions](./{folder}/)"
+
+        note_path = f"{folder}/README.md"
+        content = read_text(note_path, RESULT)
+
+        notes = (
+            f"[📖 Read Notes](./{note_path})"
+            if not is_placeholder(content)
+            else "Coming Soon"
+        )
+
+        lines.append(
+            f"| {number:02d} | {title} | {count} | "
+            f"{solutions} | {notes} |"
+        )
+
+    if counts[UNKNOWN]:
+        lines.append(
+            f"| 99 | Uncategorized | {counts[UNKNOWN]} | "
+            f"[View Solutions](./{UNKNOWN}/) | — |"
+        )
+
+    lines.extend([
+        "",
+        "## 📚 All Solved Problems",
+        "",
+    ])
+
+    for number, folder in PATTERNS.items():
+        problems = sorted(
+            [
+                problem
+                for problem, category in CLASSIFICATIONS.items()
+                if category == folder
+            ],
+            key=get_problem_id,
+        )
+
+        if not problems:
+            continue
+
+        lines.extend([
+            "<details>",
+            f"<summary><b>{number:02d}. "
+            f"{PATTERN_TITLES[number]} "
+            f"({len(problems)} Problems)</b></summary>",
+            "",
+            "| # | Problem | Solution |",
+            "|---:|---|---|",
+        ])
+
+        for problem in problems:
+            slug = get_slug(problem)
+
+            cached_id = get_cached_metadata(slug)[1]
+            problem_id = cached_id or get_problem_id(problem)
+
+            title = slug.replace("-", " ").title()
+
+            lines.append(
+                f"| {problem_id} | "
+                f"[{title}](https://leetcode.com/problems/{slug}/) | "
+                f"[💻 Code](./{folder}/{problem}/) |"
+            )
+
+        lines.extend([
+            "",
+            "</details>",
+            "",
+        ])
+
+    start = "<!-- AUTO-PROGRESS-START -->"
+    end = "<!-- AUTO-PROGRESS-END -->"
+
+    section = (
+        start + "\n\n"
+        + "\n".join(lines)
+        + "\n" + end
+    )
+
+    if start in readme and end in readme:
+        readme = re.sub(
+            re.escape(start) + r".*?" + re.escape(end),
+            lambda _: section,
+            readme,
+            flags=re.DOTALL,
+        )
+    else:
+        readme = section + "\n\n---\n\n" + readme
+
+    write_text("README.md", readme)
+
+    print("Updated automatic progress tracker.")
+
 # ============================================================
 # 25. VALIDATE FINAL REPOSITORY STRUCTURE
 # ============================================================
@@ -3206,6 +3318,9 @@ def main():
 
     print("\nStep 4: Repairing Markdown and GitHub links.")
     update_readme_links()
+
+    print("\nUpdating automatic progress tracker.")
+    update_progress_table()
 
     print("\nStep 5: Saving automatic topic metadata.")
     save_cache()
