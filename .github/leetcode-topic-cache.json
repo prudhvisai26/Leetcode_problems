@@ -1,0 +1,9 @@
+{
+  "minimum-lights-to-illuminate-a-road": {
+    "frontend_id": 3964,
+    "topics": [
+      "array",
+      "prefix sum"
+    ]
+  }
+}

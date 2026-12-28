@@ -2,7 +2,7 @@
 
 ## 📊 DSA Progress Tracker
 
-**Total Problems Solved: 54**
+**Total Problems Solved: 55**
 
 | Pattern | Topic | Problems Solved | Solutions | Notes |
 |---|---|---:|---|---|
@@ -10,7 +10,7 @@
 | 02 | Two Pointers | 6 | [View Solutions](./02-Two-Pointers/) | [📖 Read Notes](./02-Two-Pointers/README.md) |
 | 03 | Fast and Slow Pointers | 5 | [View Solutions](./03-Fast-and-Slow-Pointers/) | [📖 Read Notes](./03-Fast-and-Slow-Pointers/README.md) |
 | 04 | Merge Intervals | 4 | [View Solutions](./04-Merge-Intervals/) | [📖 Read Notes](./04-Merge-Intervals/README.md) |
-| 05 | Arrays and Strings | 13 | [View Solutions](./05-Arrays-and-Strings/) | [📖 Read Notes](./05-Arrays-and-Strings/README.md) |
+| 05 | Arrays and Strings | 14 | [View Solutions](./05-Arrays-and-Strings/) | [📖 Read Notes](./05-Arrays-and-Strings/README.md) |
 | 06 | Linked Lists | 2 | [View Solutions](./06-Linked-Lists/) | [📖 Read Notes](./06-Linked-Lists/README.md) |
 | 07 | Stack and Monotonic Stack | 7 | [View Solutions](./07-Stack/) | [📖 Read Notes](./07-Stack/README.md) |
 | 08 | Binary Search | 8 | [View Solutions](./08-Binary-Search/) | [📖 Read Notes](./08-Binary-Search/README.md) |
@@ -85,7 +85,7 @@
 </details>
 
 <details>
-<summary><b>05. Arrays and Strings (13 Problems)</b></summary>
+<summary><b>05. Arrays and Strings (14 Problems)</b></summary>
 
 | # | Problem | Solution |
 |---:|---|---|
@@ -102,6 +102,7 @@
 | 560 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | [💻 Code](./05-Arrays-and-Strings/0560-subarray-sum-equals-k/) |
 | 974 | [Subarray Sums Divisible By K](https://leetcode.com/problems/subarray-sums-divisible-by-k/) | [💻 Code](./05-Arrays-and-Strings/0974-subarray-sums-divisible-by-k/) |
 | 1094 | [Car Pooling](https://leetcode.com/problems/car-pooling/) | [💻 Code](./05-Arrays-and-Strings/1094-car-pooling/) |
+| 3964 | [Minimum Lights To Illuminate A Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | [💻 Code](./05-Arrays-and-Strings/3964-minimum-lights-to-illuminate-a-road/) |
 
 </details>
 
@@ -257,7 +258,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0128-longest-consecutive-sequence](./05-Arrays-and-Strings/0128-longest-consecutive-sequence) |
 | [0238-product-of-array-except-self](./05-Arrays-and-Strings/0238-product-of-array-except-self) |
 | [0380-insert-delete-getrandom-o1](./22-Design/0380-insert-delete-getrandom-o1) |
-| [3964-minimum-lights-to-illuminate-a-road](https://github.com/prudhvisai26/Leetcode_problems/tree/master/3964-minimum-lights-to-illuminate-a-road) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/prudhvisai26/Leetcode_problems/tree/master/05-Arrays-and-Strings/3964-minimum-lights-to-illuminate-a-road) |
 ## Binary Search
 |  |
 | ------- |
@@ -334,7 +335,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 |  |
 | ------- |
 | [0238-product-of-array-except-self](./05-Arrays-and-Strings/0238-product-of-array-except-self) |
-| [3964-minimum-lights-to-illuminate-a-road](https://github.com/prudhvisai26/Leetcode_problems/tree/master/3964-minimum-lights-to-illuminate-a-road) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/prudhvisai26/Leetcode_problems/tree/master/05-Arrays-and-Strings/3964-minimum-lights-to-illuminate-a-road) |
 ## Math
 |  |
 | ------- |
