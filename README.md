@@ -794,7 +794,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0128-longest-consecutive-sequence](./05-Arrays-and-Strings/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](./03-Fast-and-Slow-Pointers/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](./03-Fast-and-Slow-Pointers/0142-linked-list-cycle-ii) |
-| [0380-insert-delete-getrandom-o1](./05-Arrays-and-Strings/0380-insert-delete-getrandom-o1) |
+| [0380-insert-delete-getrandom-o1](./22-Design/0380-insert-delete-getrandom-o1) |
 | [0457-circular-array-loop](./03-Fast-and-Slow-Pointers/0457-circular-array-loop) |
 ## String
 |  |
@@ -835,7 +835,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0167-two-sum-ii-input-array-is-sorted](./02-Two-Pointers/0167-two-sum-ii-input-array-is-sorted) |
 | [0238-product-of-array-except-self](./05-Arrays-and-Strings/0238-product-of-array-except-self) |
 | [0287-find-the-duplicate-number](./03-Fast-and-Slow-Pointers/0287-find-the-duplicate-number) |
-| [0380-insert-delete-getrandom-o1](./05-Arrays-and-Strings/0380-insert-delete-getrandom-o1) |
+| [0380-insert-delete-getrandom-o1](./22-Design/0380-insert-delete-getrandom-o1) |
 | [0435-non-overlapping-intervals](./04-Merge-Intervals/0435-non-overlapping-intervals) |
 | [0457-circular-array-loop](./03-Fast-and-Slow-Pointers/0457-circular-array-loop) |
 | [0986-interval-list-intersections](./04-Merge-Intervals/0986-interval-list-intersections) |
@@ -918,15 +918,15 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 ## Math
 |  |
 | ------- |
-| [0380-insert-delete-getrandom-o1](./05-Arrays-and-Strings/0380-insert-delete-getrandom-o1) |
+| [0380-insert-delete-getrandom-o1](./22-Design/0380-insert-delete-getrandom-o1) |
 ## Design
 |  |
 | ------- |
-| [0380-insert-delete-getrandom-o1](./05-Arrays-and-Strings/0380-insert-delete-getrandom-o1) |
+| [0380-insert-delete-getrandom-o1](./22-Design/0380-insert-delete-getrandom-o1) |
 ## Randomized
 |  |
 | ------- |
-| [0380-insert-delete-getrandom-o1](./05-Arrays-and-Strings/0380-insert-delete-getrandom-o1) |
+| [0380-insert-delete-getrandom-o1](./22-Design/0380-insert-delete-getrandom-o1) |
 ## Matrix
 |  |
 | ------- |
