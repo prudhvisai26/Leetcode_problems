@@ -413,6 +413,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0102-binary-tree-level-order-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0199-binary-tree-right-side-view) |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -423,8 +424,18 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0102-binary-tree-level-order-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0199-binary-tree-right-side-view) |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0199-binary-tree-right-side-view](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0199-binary-tree-right-side-view) |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+## Binary Lifting
+|  |
+| ------- |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+## Lowest Common Ancestor
+|  |
+| ------- |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 <!---LeetCode Topics End-->
