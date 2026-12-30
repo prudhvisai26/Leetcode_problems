@@ -2,7 +2,7 @@
 
 ## 📊 DSA Progress Tracker
 
-**Total Problems Solved: 68**
+**Total Problems Solved: 69**
 
 | Pattern | Topic | Problems Solved | Solutions | Notes |
 |---|---|---:|---|---|
@@ -17,7 +17,7 @@
 | 09 | Queue and Monotonic Deque | 4 | [View Solutions](./09-Queue-and-Deque/) | [📖 Read Notes](./09-Queue-and-Deque/README.md) |
 | 10 | Binary Trees | 5 | [View Solutions](./10-Binary-Trees/) | [📖 Read Notes](./10-Binary-Trees/README.md) |
 | 11 | Binary Search Trees | 2 | [View Solutions](./11-Binary-Search-Trees/) | [📖 Read Notes](./11-Binary-Search-Trees/README.md) |
-| 12 | Tries | 1 | [View Solutions](./12-Tries/) | Coming Soon |
+| 12 | Tries | 2 | [View Solutions](./12-Tries/) | Coming Soon |
 | 13 | Graphs, BFS and DFS | 2 | [View Solutions](./13-Graphs-BFS-and-DFS/) | Coming Soon |
 | 14 | Topological Sort | 1 | [View Solutions](./14-Topological-Sort/) | Coming Soon |
 | 15 | Union Find | 0 | [View Solutions](./15-Union-Find/) | Coming Soon |
@@ -183,11 +183,12 @@
 </details>
 
 <details>
-<summary><b>12. Tries (1 Problems)</b></summary>
+<summary><b>12. Tries (2 Problems)</b></summary>
 
 | # | Problem | Solution |
 |---:|---|---|
 | 208 | [Implement Trie Prefix Tree](https://leetcode.com/problems/implement-trie-prefix-tree/) | [💻 Code](./12-Tries/0208-implement-trie-prefix-tree/) |
+| 211 | [Design Add And Search Words Data Structure](https://leetcode.com/problems/design-add-and-search-words-data-structure/) | [💻 Code](./12-Tries/0211-design-add-and-search-words-data-structure/) |
 
 </details>
 
@@ -278,7 +279,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0049-group-anagrams](./05-Arrays-and-Strings/0049-group-anagrams) |
 | [0649-dota2-senate](https://github.com/prudhvisai26/Leetcode_problems/tree/master/09-Queue-and-Deque/0649-dota2-senate) |
 | [0208-implement-trie-prefix-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/0208-implement-trie-prefix-tree) |
-| [0211-design-add-and-search-words-data-structure](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0211-design-add-and-search-words-data-structure) |
+| [0211-design-add-and-search-words-data-structure](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/0211-design-add-and-search-words-data-structure) |
 ## Sliding Window
 |  |
 | ------- |
@@ -416,7 +417,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0622-design-circular-queue](https://github.com/prudhvisai26/Leetcode_problems/tree/master/09-Queue-and-Deque/0622-design-circular-queue) |
 | [0208-implement-trie-prefix-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/0208-implement-trie-prefix-tree) |
 | [0380-insert-delete-getrandom-o1](./22-Design/0380-insert-delete-getrandom-o1) |
-| [0211-design-add-and-search-words-data-structure](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0211-design-add-and-search-words-data-structure) |
+| [0211-design-add-and-search-words-data-structure](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/0211-design-add-and-search-words-data-structure) |
 ## Randomized
 |  |
 | ------- |
@@ -485,7 +486,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0098-validate-binary-search-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/11-Binary-Search-Trees/0098-validate-binary-search-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/prudhvisai26/Leetcode_problems/tree/master/11-Binary-Search-Trees/0230-kth-smallest-element-in-a-bst) |
-| [0211-design-add-and-search-words-data-structure](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0211-design-add-and-search-words-data-structure) |
+| [0211-design-add-and-search-words-data-structure](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/0211-design-add-and-search-words-data-structure) |
 ## Binary Lifting
 |  |
 | ------- |
@@ -519,5 +520,5 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 |  |
 | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/0208-implement-trie-prefix-tree) |
-| [0211-design-add-and-search-words-data-structure](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0211-design-add-and-search-words-data-structure) |
+| [0211-design-add-and-search-words-data-structure](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/0211-design-add-and-search-words-data-structure) |
 <!---LeetCode Topics End-->
