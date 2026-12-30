@@ -2,7 +2,7 @@
 
 ## 📊 DSA Progress Tracker
 
-**Total Problems Solved: 69**
+**Total Problems Solved: 70**
 
 | Pattern | Topic | Problems Solved | Solutions | Notes |
 |---|---|---:|---|---|
@@ -17,7 +17,7 @@
 | 09 | Queue and Monotonic Deque | 4 | [View Solutions](./09-Queue-and-Deque/) | [📖 Read Notes](./09-Queue-and-Deque/README.md) |
 | 10 | Binary Trees | 5 | [View Solutions](./10-Binary-Trees/) | [📖 Read Notes](./10-Binary-Trees/README.md) |
 | 11 | Binary Search Trees | 2 | [View Solutions](./11-Binary-Search-Trees/) | [📖 Read Notes](./11-Binary-Search-Trees/README.md) |
-| 12 | Tries | 2 | [View Solutions](./12-Tries/) | Coming Soon |
+| 12 | Tries | 3 | [View Solutions](./12-Tries/) | Coming Soon |
 | 13 | Graphs, BFS and DFS | 2 | [View Solutions](./13-Graphs-BFS-and-DFS/) | Coming Soon |
 | 14 | Topological Sort | 1 | [View Solutions](./14-Topological-Sort/) | Coming Soon |
 | 15 | Union Find | 0 | [View Solutions](./15-Union-Find/) | Coming Soon |
@@ -183,12 +183,13 @@
 </details>
 
 <details>
-<summary><b>12. Tries (2 Problems)</b></summary>
+<summary><b>12. Tries (3 Problems)</b></summary>
 
 | # | Problem | Solution |
 |---:|---|---|
 | 208 | [Implement Trie Prefix Tree](https://leetcode.com/problems/implement-trie-prefix-tree/) | [💻 Code](./12-Tries/0208-implement-trie-prefix-tree/) |
 | 211 | [Design Add And Search Words Data Structure](https://leetcode.com/problems/design-add-and-search-words-data-structure/) | [💻 Code](./12-Tries/0211-design-add-and-search-words-data-structure/) |
+| 1268 | [Search Suggestions System](https://leetcode.com/problems/search-suggestions-system/) | [💻 Code](./12-Tries/1268-search-suggestions-system/) |
 
 </details>
 
@@ -280,7 +281,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0649-dota2-senate](https://github.com/prudhvisai26/Leetcode_problems/tree/master/09-Queue-and-Deque/0649-dota2-senate) |
 | [0208-implement-trie-prefix-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/0211-design-add-and-search-words-data-structure) |
-| [1268-search-suggestions-system](https://github.com/prudhvisai26/Leetcode_problems/tree/master/1268-search-suggestions-system) |
+| [1268-search-suggestions-system](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/1268-search-suggestions-system) |
 ## Sliding Window
 |  |
 | ------- |
@@ -325,13 +326,13 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0239-sliding-window-maximum](https://github.com/prudhvisai26/Leetcode_problems/tree/master/09-Queue-and-Deque/0239-sliding-window-maximum) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/prudhvisai26/Leetcode_problems/tree/master/14-Topological-Sort/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [0380-insert-delete-getrandom-o1](./22-Design/0380-insert-delete-getrandom-o1) |
-| [1268-search-suggestions-system](https://github.com/prudhvisai26/Leetcode_problems/tree/master/1268-search-suggestions-system) |
+| [1268-search-suggestions-system](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/1268-search-suggestions-system) |
 ## Binary Search
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](./02-Two-Pointers/0167-two-sum-ii-input-array-is-sorted) |
 | [0287-find-the-duplicate-number](./03-Fast-and-Slow-Pointers/0287-find-the-duplicate-number) |
-| [1268-search-suggestions-system](https://github.com/prudhvisai26/Leetcode_problems/tree/master/1268-search-suggestions-system) |
+| [1268-search-suggestions-system](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/1268-search-suggestions-system) |
 ## Sorting
 |  |
 | ------- |
@@ -340,7 +341,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0435-non-overlapping-intervals](./04-Merge-Intervals/0435-non-overlapping-intervals) |
 | [0049-group-anagrams](./05-Arrays-and-Strings/0049-group-anagrams) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0987-vertical-order-traversal-of-a-binary-tree) |
-| [1268-search-suggestions-system](https://github.com/prudhvisai26/Leetcode_problems/tree/master/1268-search-suggestions-system) |
+| [1268-search-suggestions-system](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/1268-search-suggestions-system) |
 ## Greedy
 |  |
 | ------- |
@@ -442,7 +443,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | ------- |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/prudhvisai26/Leetcode_problems/tree/master/09-Queue-and-Deque/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
 | [0239-sliding-window-maximum](https://github.com/prudhvisai26/Leetcode_problems/tree/master/09-Queue-and-Deque/0239-sliding-window-maximum) |
-| [1268-search-suggestions-system](https://github.com/prudhvisai26/Leetcode_problems/tree/master/1268-search-suggestions-system) |
+| [1268-search-suggestions-system](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/1268-search-suggestions-system) |
 ## Ordered Set
 |  |
 | ------- |
@@ -526,5 +527,5 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/0211-design-add-and-search-words-data-structure) |
-| [1268-search-suggestions-system](https://github.com/prudhvisai26/Leetcode_problems/tree/master/1268-search-suggestions-system) |
+| [1268-search-suggestions-system](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/1268-search-suggestions-system) |
 <!---LeetCode Topics End-->
