@@ -2,7 +2,7 @@
 
 ## 📊 DSA Progress Tracker
 
-**Total Problems Solved: 64**
+**Total Problems Solved: 65**
 
 | Pattern | Topic | Problems Solved | Solutions | Notes |
 |---|---|---:|---|---|
@@ -16,7 +16,7 @@
 | 08 | Binary Search | 8 | [View Solutions](./08-Binary-Search/) | [📖 Read Notes](./08-Binary-Search/README.md) |
 | 09 | Queue and Monotonic Deque | 4 | [View Solutions](./09-Queue-and-Deque/) | [📖 Read Notes](./09-Queue-and-Deque/README.md) |
 | 10 | Binary Trees | 4 | [View Solutions](./10-Binary-Trees/) | [📖 Read Notes](./10-Binary-Trees/README.md) |
-| 11 | Binary Search Trees | 0 | [View Solutions](./11-Binary-Search-Trees/) | Coming Soon |
+| 11 | Binary Search Trees | 1 | [View Solutions](./11-Binary-Search-Trees/) | Coming Soon |
 | 12 | Tries | 0 | [View Solutions](./12-Tries/) | Coming Soon |
 | 13 | Graphs, BFS and DFS | 2 | [View Solutions](./13-Graphs-BFS-and-DFS/) | Coming Soon |
 | 14 | Topological Sort | 1 | [View Solutions](./14-Topological-Sort/) | Coming Soon |
@@ -168,6 +168,15 @@
 | 124 | [Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum/) | [💻 Code](./10-Binary-Trees/0124-binary-tree-maximum-path-sum/) |
 | 199 | [Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/) | [💻 Code](./10-Binary-Trees/0199-binary-tree-right-side-view/) |
 | 236 | [Lowest Common Ancestor Of A Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) | [💻 Code](./10-Binary-Trees/0236-lowest-common-ancestor-of-a-binary-tree/) |
+
+</details>
+
+<details>
+<summary><b>11. Binary Search Trees (1 Problems)</b></summary>
+
+| # | Problem | Solution |
+|---:|---|---|
+| 98 | [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) | [💻 Code](./11-Binary-Search-Trees/0098-validate-binary-search-tree/) |
 
 </details>
 
@@ -430,7 +439,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0199-binary-tree-right-side-view](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0199-binary-tree-right-side-view) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0124-binary-tree-maximum-path-sum) |
-| [0098-validate-binary-search-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0098-validate-binary-search-tree) |
+| [0098-validate-binary-search-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/11-Binary-Search-Trees/0098-validate-binary-search-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -443,14 +452,14 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0199-binary-tree-right-side-view](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0199-binary-tree-right-side-view) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0124-binary-tree-maximum-path-sum) |
-| [0098-validate-binary-search-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0098-validate-binary-search-tree) |
+| [0098-validate-binary-search-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/11-Binary-Search-Trees/0098-validate-binary-search-tree) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0199-binary-tree-right-side-view](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0199-binary-tree-right-side-view) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0124-binary-tree-maximum-path-sum) |
-| [0098-validate-binary-search-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0098-validate-binary-search-tree) |
+| [0098-validate-binary-search-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/11-Binary-Search-Trees/0098-validate-binary-search-tree) |
 ## Binary Lifting
 |  |
 | ------- |
@@ -478,5 +487,5 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 ## Binary Search Tree
 |  |
 | ------- |
-| [0098-validate-binary-search-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0098-validate-binary-search-tree) |
+| [0098-validate-binary-search-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/11-Binary-Search-Trees/0098-validate-binary-search-tree) |
 <!---LeetCode Topics End-->
