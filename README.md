@@ -440,6 +440,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0124-binary-tree-maximum-path-sum) |
 | [0098-validate-binary-search-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/11-Binary-Search-Trees/0098-validate-binary-search-tree) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0230-kth-smallest-element-in-a-bst) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -453,6 +454,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0124-binary-tree-maximum-path-sum) |
 | [0098-validate-binary-search-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/11-Binary-Search-Trees/0098-validate-binary-search-tree) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0230-kth-smallest-element-in-a-bst) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -460,6 +462,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0124-binary-tree-maximum-path-sum) |
 | [0098-validate-binary-search-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/11-Binary-Search-Trees/0098-validate-binary-search-tree) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0230-kth-smallest-element-in-a-bst) |
 ## Binary Lifting
 |  |
 | ------- |
@@ -488,4 +491,5 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/11-Binary-Search-Trees/0098-validate-binary-search-tree) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0230-kth-smallest-element-in-a-bst) |
 <!---LeetCode Topics End-->
