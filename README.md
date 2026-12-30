@@ -280,6 +280,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0649-dota2-senate](https://github.com/prudhvisai26/Leetcode_problems/tree/master/09-Queue-and-Deque/0649-dota2-senate) |
 | [0208-implement-trie-prefix-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/0211-design-add-and-search-words-data-structure) |
+| [1268-search-suggestions-system](https://github.com/prudhvisai26/Leetcode_problems/tree/master/1268-search-suggestions-system) |
 ## Sliding Window
 |  |
 | ------- |
@@ -324,11 +325,13 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0239-sliding-window-maximum](https://github.com/prudhvisai26/Leetcode_problems/tree/master/09-Queue-and-Deque/0239-sliding-window-maximum) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/prudhvisai26/Leetcode_problems/tree/master/14-Topological-Sort/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [0380-insert-delete-getrandom-o1](./22-Design/0380-insert-delete-getrandom-o1) |
+| [1268-search-suggestions-system](https://github.com/prudhvisai26/Leetcode_problems/tree/master/1268-search-suggestions-system) |
 ## Binary Search
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](./02-Two-Pointers/0167-two-sum-ii-input-array-is-sorted) |
 | [0287-find-the-duplicate-number](./03-Fast-and-Slow-Pointers/0287-find-the-duplicate-number) |
+| [1268-search-suggestions-system](https://github.com/prudhvisai26/Leetcode_problems/tree/master/1268-search-suggestions-system) |
 ## Sorting
 |  |
 | ------- |
@@ -337,6 +340,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0435-non-overlapping-intervals](./04-Merge-Intervals/0435-non-overlapping-intervals) |
 | [0049-group-anagrams](./05-Arrays-and-Strings/0049-group-anagrams) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0987-vertical-order-traversal-of-a-binary-tree) |
+| [1268-search-suggestions-system](https://github.com/prudhvisai26/Leetcode_problems/tree/master/1268-search-suggestions-system) |
 ## Greedy
 |  |
 | ------- |
@@ -416,8 +420,8 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | ------- |
 | [0622-design-circular-queue](https://github.com/prudhvisai26/Leetcode_problems/tree/master/09-Queue-and-Deque/0622-design-circular-queue) |
 | [0208-implement-trie-prefix-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/0208-implement-trie-prefix-tree) |
-| [0380-insert-delete-getrandom-o1](./22-Design/0380-insert-delete-getrandom-o1) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/0211-design-add-and-search-words-data-structure) |
+| [0380-insert-delete-getrandom-o1](./22-Design/0380-insert-delete-getrandom-o1) |
 ## Randomized
 |  |
 | ------- |
@@ -438,6 +442,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | ------- |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/prudhvisai26/Leetcode_problems/tree/master/09-Queue-and-Deque/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
 | [0239-sliding-window-maximum](https://github.com/prudhvisai26/Leetcode_problems/tree/master/09-Queue-and-Deque/0239-sliding-window-maximum) |
+| [1268-search-suggestions-system](https://github.com/prudhvisai26/Leetcode_problems/tree/master/1268-search-suggestions-system) |
 ## Ordered Set
 |  |
 | ------- |
@@ -521,4 +526,5 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/0211-design-add-and-search-words-data-structure) |
+| [1268-search-suggestions-system](https://github.com/prudhvisai26/Leetcode_problems/tree/master/1268-search-suggestions-system) |
 <!---LeetCode Topics End-->
