@@ -2,7 +2,7 @@
 
 ## 📊 DSA Progress Tracker
 
-**Total Problems Solved: 66**
+**Total Problems Solved: 67**
 
 | Pattern | Topic | Problems Solved | Solutions | Notes |
 |---|---|---:|---|---|
@@ -15,7 +15,7 @@
 | 07 | Stack and Monotonic Stack | 7 | [View Solutions](./07-Stack/) | [📖 Read Notes](./07-Stack/README.md) |
 | 08 | Binary Search | 8 | [View Solutions](./08-Binary-Search/) | [📖 Read Notes](./08-Binary-Search/README.md) |
 | 09 | Queue and Monotonic Deque | 4 | [View Solutions](./09-Queue-and-Deque/) | [📖 Read Notes](./09-Queue-and-Deque/README.md) |
-| 10 | Binary Trees | 4 | [View Solutions](./10-Binary-Trees/) | [📖 Read Notes](./10-Binary-Trees/README.md) |
+| 10 | Binary Trees | 5 | [View Solutions](./10-Binary-Trees/) | [📖 Read Notes](./10-Binary-Trees/README.md) |
 | 11 | Binary Search Trees | 2 | [View Solutions](./11-Binary-Search-Trees/) | [📖 Read Notes](./11-Binary-Search-Trees/README.md) |
 | 12 | Tries | 0 | [View Solutions](./12-Tries/) | Coming Soon |
 | 13 | Graphs, BFS and DFS | 2 | [View Solutions](./13-Graphs-BFS-and-DFS/) | Coming Soon |
@@ -160,7 +160,7 @@
 </details>
 
 <details>
-<summary><b>10. Binary Trees (4 Problems)</b></summary>
+<summary><b>10. Binary Trees (5 Problems)</b></summary>
 
 | # | Problem | Solution |
 |---:|---|---|
@@ -168,6 +168,7 @@
 | 124 | [Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum/) | [💻 Code](./10-Binary-Trees/0124-binary-tree-maximum-path-sum/) |
 | 199 | [Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/) | [💻 Code](./10-Binary-Trees/0199-binary-tree-right-side-view/) |
 | 236 | [Lowest Common Ancestor Of A Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) | [💻 Code](./10-Binary-Trees/0236-lowest-common-ancestor-of-a-binary-tree/) |
+| 987 | [Vertical Order Traversal Of A Binary Tree](https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree/) | [💻 Code](./10-Binary-Trees/0987-vertical-order-traversal-of-a-binary-tree/) |
 
 </details>
 
@@ -258,7 +259,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0049-group-anagrams](./05-Arrays-and-Strings/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](./05-Arrays-and-Strings/0128-longest-consecutive-sequence) |
 | [0380-insert-delete-getrandom-o1](./22-Design/0380-insert-delete-getrandom-o1) |
-| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0987-vertical-order-traversal-of-a-binary-tree) |
 ## String
 |  |
 | ------- |
@@ -322,7 +323,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0075-sort-colors](./02-Two-Pointers/0075-sort-colors) |
 | [0435-non-overlapping-intervals](./04-Merge-Intervals/0435-non-overlapping-intervals) |
 | [0049-group-anagrams](./05-Arrays-and-Strings/0049-group-anagrams) |
-| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Greedy
 |  |
 | ------- |
@@ -444,13 +445,13 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0124-binary-tree-maximum-path-sum](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0124-binary-tree-maximum-path-sum) |
 | [0098-validate-binary-search-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/11-Binary-Search-Trees/0098-validate-binary-search-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/prudhvisai26/Leetcode_problems/tree/master/11-Binary-Search-Trees/0230-kth-smallest-element-in-a-bst) |
-| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0102-binary-tree-level-order-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0199-binary-tree-right-side-view) |
-| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -460,7 +461,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0124-binary-tree-maximum-path-sum](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0124-binary-tree-maximum-path-sum) |
 | [0098-validate-binary-search-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/11-Binary-Search-Trees/0098-validate-binary-search-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/prudhvisai26/Leetcode_problems/tree/master/11-Binary-Search-Trees/0230-kth-smallest-element-in-a-bst) |
-| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -469,7 +470,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0124-binary-tree-maximum-path-sum](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0124-binary-tree-maximum-path-sum) |
 | [0098-validate-binary-search-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/11-Binary-Search-Trees/0098-validate-binary-search-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/prudhvisai26/Leetcode_problems/tree/master/11-Binary-Search-Trees/0230-kth-smallest-element-in-a-bst) |
-| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Binary Lifting
 |  |
 | ------- |
