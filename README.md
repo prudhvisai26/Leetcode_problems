@@ -270,21 +270,21 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0036-valid-sudoku](./05-Arrays-and-Strings/0036-valid-sudoku) |
 | [0049-group-anagrams](./05-Arrays-and-Strings/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](./05-Arrays-and-Strings/0128-longest-consecutive-sequence) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/prudhvisai26/Leetcode_problems/tree/master/05-Arrays-and-Strings/2053-kth-distinct-string-in-an-array) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0208-implement-trie-prefix-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/0208-implement-trie-prefix-tree) |
 | [0380-insert-delete-getrandom-o1](./22-Design/0380-insert-delete-getrandom-o1) |
-| [2053-kth-distinct-string-in-an-array](https://github.com/prudhvisai26/Leetcode_problems/tree/master/05-Arrays-and-Strings/2053-kth-distinct-string-in-an-array) |
 ## String
 |  |
 | ------- |
 | [0076-minimum-window-substring](./01-Sliding-Window/0076-minimum-window-substring) |
 | [0125-valid-palindrome](./02-Two-Pointers/0125-valid-palindrome) |
 | [0049-group-anagrams](./05-Arrays-and-Strings/0049-group-anagrams) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/prudhvisai26/Leetcode_problems/tree/master/05-Arrays-and-Strings/2053-kth-distinct-string-in-an-array) |
 | [0649-dota2-senate](https://github.com/prudhvisai26/Leetcode_problems/tree/master/09-Queue-and-Deque/0649-dota2-senate) |
 | [0208-implement-trie-prefix-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/0211-design-add-and-search-words-data-structure) |
 | [1268-search-suggestions-system](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/1268-search-suggestions-system) |
-| [2053-kth-distinct-string-in-an-array](https://github.com/prudhvisai26/Leetcode_problems/tree/master/05-Arrays-and-Strings/2053-kth-distinct-string-in-an-array) |
 ## Sliding Window
 |  |
 | ------- |
@@ -324,13 +324,14 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0128-longest-consecutive-sequence](./05-Arrays-and-Strings/0128-longest-consecutive-sequence) |
 | [0238-product-of-array-except-self](./05-Arrays-and-Strings/0238-product-of-array-except-self) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/prudhvisai26/Leetcode_problems/tree/master/05-Arrays-and-Strings/3964-minimum-lights-to-illuminate-a-road) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/prudhvisai26/Leetcode_problems/tree/master/05-Arrays-and-Strings/2053-kth-distinct-string-in-an-array) |
 | [0622-design-circular-queue](https://github.com/prudhvisai26/Leetcode_problems/tree/master/09-Queue-and-Deque/0622-design-circular-queue) |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/prudhvisai26/Leetcode_problems/tree/master/09-Queue-and-Deque/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
 | [0239-sliding-window-maximum](https://github.com/prudhvisai26/Leetcode_problems/tree/master/09-Queue-and-Deque/0239-sliding-window-maximum) |
 | [1268-search-suggestions-system](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/1268-search-suggestions-system) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/prudhvisai26/Leetcode_problems/tree/master/14-Topological-Sort/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [0380-insert-delete-getrandom-o1](./22-Design/0380-insert-delete-getrandom-o1) |
-| [2053-kth-distinct-string-in-an-array](https://github.com/prudhvisai26/Leetcode_problems/tree/master/05-Arrays-and-Strings/2053-kth-distinct-string-in-an-array) |
+| [0200-number-of-islands](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0200-number-of-islands) |
 ## Binary Search
 |  |
 | ------- |
@@ -411,6 +412,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](./05-Arrays-and-Strings/0128-longest-consecutive-sequence) |
+| [0200-number-of-islands](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0200-number-of-islands) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -435,6 +437,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 |  |
 | ------- |
 | [0036-valid-sudoku](./05-Arrays-and-Strings/0036-valid-sudoku) |
+| [0200-number-of-islands](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0200-number-of-islands) |
 ## Queue
 |  |
 | ------- |
@@ -477,6 +480,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0102-binary-tree-level-order-traversal](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0102-binary-tree-level-order-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0199-binary-tree-right-side-view) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0987-vertical-order-traversal-of-a-binary-tree) |
+| [0200-number-of-islands](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0200-number-of-islands) |
 ## Binary Tree
 |  |
 | ------- |
@@ -497,6 +501,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0098-validate-binary-search-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/11-Binary-Search-Trees/0098-validate-binary-search-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/prudhvisai26/Leetcode_problems/tree/master/11-Binary-Search-Trees/0230-kth-smallest-element-in-a-bst) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/0211-design-add-and-search-words-data-structure) |
+| [0200-number-of-islands](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0200-number-of-islands) |
 ## Binary Lifting
 |  |
 | ------- |
