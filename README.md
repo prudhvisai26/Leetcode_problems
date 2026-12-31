@@ -2,7 +2,7 @@
 
 ## 📊 DSA Progress Tracker
 
-**Total Problems Solved: 74**
+**Total Problems Solved: 75**
 
 | Pattern | Topic | Problems Solved | Solutions | Notes |
 |---|---|---:|---|---|
@@ -18,7 +18,7 @@
 | 10 | Binary Trees | 5 | [View Solutions](./10-Binary-Trees/) | [📖 Read Notes](./10-Binary-Trees/README.md) |
 | 11 | Binary Search Trees | 2 | [View Solutions](./11-Binary-Search-Trees/) | [📖 Read Notes](./11-Binary-Search-Trees/README.md) |
 | 12 | Tries | 3 | [View Solutions](./12-Tries/) | [📖 Read Notes](./12-Tries/README.md) |
-| 13 | Graphs, BFS and DFS | 5 | [View Solutions](./13-Graphs-BFS-and-DFS/) | Coming Soon |
+| 13 | Graphs, BFS and DFS | 6 | [View Solutions](./13-Graphs-BFS-and-DFS/) | Coming Soon |
 | 14 | Topological Sort | 1 | [View Solutions](./14-Topological-Sort/) | Coming Soon |
 | 15 | Union Find | 0 | [View Solutions](./15-Union-Find/) | Coming Soon |
 | 16 | Shortest Path and Minimum Spanning Tree | 0 | [View Solutions](./16-Shortest-Path-and-MST/) | Coming Soon |
@@ -195,10 +195,11 @@
 </details>
 
 <details>
-<summary><b>13. Graphs, BFS and DFS (5 Problems)</b></summary>
+<summary><b>13. Graphs, BFS and DFS (6 Problems)</b></summary>
 
 | # | Problem | Solution |
 |---:|---|---|
+| 133 | [Clone Graph](https://leetcode.com/problems/clone-graph/) | [💻 Code](./13-Graphs-BFS-and-DFS/0133-clone-graph/) |
 | 200 | [Number Of Islands](https://leetcode.com/problems/number-of-islands/) | [💻 Code](./13-Graphs-BFS-and-DFS/0200-number-of-islands/) |
 | 733 | [Flood Fill](https://leetcode.com/problems/flood-fill/) | [💻 Code](./13-Graphs-BFS-and-DFS/0733-flood-fill/) |
 | 994 | [Rotting Oranges](https://leetcode.com/problems/rotting-oranges/) | [💻 Code](./13-Graphs-BFS-and-DFS/0994-rotting-oranges/) |
@@ -277,7 +278,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0208-implement-trie-prefix-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/0208-implement-trie-prefix-tree) |
 | [0380-insert-delete-getrandom-o1](./22-Design/0380-insert-delete-getrandom-o1) |
-| [0133-clone-graph](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0133-clone-graph) |
+| [0133-clone-graph](https://github.com/prudhvisai26/Leetcode_problems/tree/master/13-Graphs-BFS-and-DFS/0133-clone-graph) |
 ## String
 |  |
 | ------- |
@@ -488,7 +489,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0200-number-of-islands](https://github.com/prudhvisai26/Leetcode_problems/tree/master/13-Graphs-BFS-and-DFS/0200-number-of-islands) |
 | [0994-rotting-oranges](https://github.com/prudhvisai26/Leetcode_problems/tree/master/13-Graphs-BFS-and-DFS/0994-rotting-oranges) |
-| [0133-clone-graph](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0133-clone-graph) |
+| [0133-clone-graph](https://github.com/prudhvisai26/Leetcode_problems/tree/master/13-Graphs-BFS-and-DFS/0133-clone-graph) |
 ## Binary Tree
 |  |
 | ------- |
@@ -510,7 +511,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0230-kth-smallest-element-in-a-bst](https://github.com/prudhvisai26/Leetcode_problems/tree/master/11-Binary-Search-Trees/0230-kth-smallest-element-in-a-bst) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/0211-design-add-and-search-words-data-structure) |
 | [0200-number-of-islands](https://github.com/prudhvisai26/Leetcode_problems/tree/master/13-Graphs-BFS-and-DFS/0200-number-of-islands) |
-| [0133-clone-graph](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0133-clone-graph) |
+| [0133-clone-graph](https://github.com/prudhvisai26/Leetcode_problems/tree/master/13-Graphs-BFS-and-DFS/0133-clone-graph) |
 ## Binary Lifting
 |  |
 | ------- |
@@ -528,7 +529,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/prudhvisai26/Leetcode_problems/tree/master/13-Graphs-BFS-and-DFS/1791-find-center-of-star-graph) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/prudhvisai26/Leetcode_problems/tree/master/14-Topological-Sort/3530-maximum-profit-from-valid-topological-order-in-dag) |
-| [0133-clone-graph](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0133-clone-graph) |
+| [0133-clone-graph](https://github.com/prudhvisai26/Leetcode_problems/tree/master/13-Graphs-BFS-and-DFS/0133-clone-graph) |
 ## Topological Sort
 |  |
 | ------- |
