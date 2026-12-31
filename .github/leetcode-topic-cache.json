@@ -1,4 +1,13 @@
 {
+  "kth-distinct-string-in-an-array": {
+    "frontend_id": 2053,
+    "topics": [
+      "array",
+      "counting",
+      "hash table",
+      "string"
+    ]
+  },
   "minimum-lights-to-illuminate-a-road": {
     "frontend_id": 3964,
     "topics": [
