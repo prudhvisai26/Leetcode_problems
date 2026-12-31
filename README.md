@@ -269,6 +269,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 |  |
 | ------- |
 | [0076-minimum-window-substring](./01-Sliding-Window/0076-minimum-window-substring) |
+| [0438-find-all-anagrams-in-a-string](https://github.com/prudhvisai26/Leetcode_problems/tree/master/01-Sliding-Window/0438-find-all-anagrams-in-a-string) |
 | [0141-linked-list-cycle](./03-Fast-and-Slow-Pointers/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](./03-Fast-and-Slow-Pointers/0142-linked-list-cycle-ii) |
 | [0457-circular-array-loop](./03-Fast-and-Slow-Pointers/0457-circular-array-loop) |
@@ -280,11 +281,11 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0208-implement-trie-prefix-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/0208-implement-trie-prefix-tree) |
 | [0133-clone-graph](https://github.com/prudhvisai26/Leetcode_problems/tree/master/13-Graphs-BFS-and-DFS/0133-clone-graph) |
 | [0380-insert-delete-getrandom-o1](./22-Design/0380-insert-delete-getrandom-o1) |
-| [0438-find-all-anagrams-in-a-string](https://github.com/prudhvisai26/Leetcode_problems/tree/master/01-Sliding-Window/0438-find-all-anagrams-in-a-string) |
 ## String
 |  |
 | ------- |
 | [0076-minimum-window-substring](./01-Sliding-Window/0076-minimum-window-substring) |
+| [0438-find-all-anagrams-in-a-string](https://github.com/prudhvisai26/Leetcode_problems/tree/master/01-Sliding-Window/0438-find-all-anagrams-in-a-string) |
 | [0125-valid-palindrome](./02-Two-Pointers/0125-valid-palindrome) |
 | [0049-group-anagrams](./05-Arrays-and-Strings/0049-group-anagrams) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/prudhvisai26/Leetcode_problems/tree/master/05-Arrays-and-Strings/2053-kth-distinct-string-in-an-array) |
@@ -292,14 +293,13 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0208-implement-trie-prefix-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/0211-design-add-and-search-words-data-structure) |
 | [1268-search-suggestions-system](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/1268-search-suggestions-system) |
-| [0438-find-all-anagrams-in-a-string](https://github.com/prudhvisai26/Leetcode_problems/tree/master/01-Sliding-Window/0438-find-all-anagrams-in-a-string) |
 ## Sliding Window
 |  |
 | ------- |
 | [0076-minimum-window-substring](./01-Sliding-Window/0076-minimum-window-substring) |
+| [0438-find-all-anagrams-in-a-string](https://github.com/prudhvisai26/Leetcode_problems/tree/master/01-Sliding-Window/0438-find-all-anagrams-in-a-string) |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/prudhvisai26/Leetcode_problems/tree/master/09-Queue-and-Deque/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
 | [0239-sliding-window-maximum](https://github.com/prudhvisai26/Leetcode_problems/tree/master/09-Queue-and-Deque/0239-sliding-window-maximum) |
-| [0438-find-all-anagrams-in-a-string](https://github.com/prudhvisai26/Leetcode_problems/tree/master/01-Sliding-Window/0438-find-all-anagrams-in-a-string) |
 ## Two Pointers
 |  |
 | ------- |
@@ -342,6 +342,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0994-rotting-oranges](https://github.com/prudhvisai26/Leetcode_problems/tree/master/13-Graphs-BFS-and-DFS/0994-rotting-oranges) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/prudhvisai26/Leetcode_problems/tree/master/14-Topological-Sort/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [0380-insert-delete-getrandom-o1](./22-Design/0380-insert-delete-getrandom-o1) |
+| [1944-number-of-visible-people-in-a-queue](https://github.com/prudhvisai26/Leetcode_problems/tree/master/1944-number-of-visible-people-in-a-queue) |
 ## Binary Search
 |  |
 | ------- |
@@ -383,10 +384,12 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | ------- |
 | [0042-trapping-rain-water](./02-Two-Pointers/0042-trapping-rain-water) |
 | [0143-reorder-list](./03-Fast-and-Slow-Pointers/0143-reorder-list) |
+| [1944-number-of-visible-people-in-a-queue](https://github.com/prudhvisai26/Leetcode_problems/tree/master/1944-number-of-visible-people-in-a-queue) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0042-trapping-rain-water](./02-Two-Pointers/0042-trapping-rain-water) |
+| [1944-number-of-visible-people-in-a-queue](https://github.com/prudhvisai26/Leetcode_problems/tree/master/1944-number-of-visible-people-in-a-queue) |
 ## Linked List
 |  |
 | ------- |
