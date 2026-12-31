@@ -2,7 +2,7 @@
 
 ## 📊 DSA Progress Tracker
 
-**Total Problems Solved: 73**
+**Total Problems Solved: 74**
 
 | Pattern | Topic | Problems Solved | Solutions | Notes |
 |---|---|---:|---|---|
@@ -18,7 +18,7 @@
 | 10 | Binary Trees | 5 | [View Solutions](./10-Binary-Trees/) | [📖 Read Notes](./10-Binary-Trees/README.md) |
 | 11 | Binary Search Trees | 2 | [View Solutions](./11-Binary-Search-Trees/) | [📖 Read Notes](./11-Binary-Search-Trees/README.md) |
 | 12 | Tries | 3 | [View Solutions](./12-Tries/) | [📖 Read Notes](./12-Tries/README.md) |
-| 13 | Graphs, BFS and DFS | 4 | [View Solutions](./13-Graphs-BFS-and-DFS/) | Coming Soon |
+| 13 | Graphs, BFS and DFS | 5 | [View Solutions](./13-Graphs-BFS-and-DFS/) | Coming Soon |
 | 14 | Topological Sort | 1 | [View Solutions](./14-Topological-Sort/) | Coming Soon |
 | 15 | Union Find | 0 | [View Solutions](./15-Union-Find/) | Coming Soon |
 | 16 | Shortest Path and Minimum Spanning Tree | 0 | [View Solutions](./16-Shortest-Path-and-MST/) | Coming Soon |
@@ -195,13 +195,14 @@
 </details>
 
 <details>
-<summary><b>13. Graphs, BFS and DFS (4 Problems)</b></summary>
+<summary><b>13. Graphs, BFS and DFS (5 Problems)</b></summary>
 
 | # | Problem | Solution |
 |---:|---|---|
 | 200 | [Number Of Islands](https://leetcode.com/problems/number-of-islands/) | [💻 Code](./13-Graphs-BFS-and-DFS/0200-number-of-islands/) |
 | 733 | [Flood Fill](https://leetcode.com/problems/flood-fill/) | [💻 Code](./13-Graphs-BFS-and-DFS/0733-flood-fill/) |
 | 994 | [Rotting Oranges](https://leetcode.com/problems/rotting-oranges/) | [💻 Code](./13-Graphs-BFS-and-DFS/0994-rotting-oranges/) |
+| 1791 | [Find Center Of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/) | [💻 Code](./13-Graphs-BFS-and-DFS/1791-find-center-of-star-graph/) |
 | 2097 | [Valid Arrangement Of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) | [💻 Code](./13-Graphs-BFS-and-DFS/2097-valid-arrangement-of-pairs/) |
 
 </details>
@@ -523,7 +524,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/prudhvisai26/Leetcode_problems/tree/master/14-Topological-Sort/3530-maximum-profit-from-valid-topological-order-in-dag) |
-| [1791-find-center-of-star-graph](https://github.com/prudhvisai26/Leetcode_problems/tree/master/1791-find-center-of-star-graph) |
+| [1791-find-center-of-star-graph](https://github.com/prudhvisai26/Leetcode_problems/tree/master/13-Graphs-BFS-and-DFS/1791-find-center-of-star-graph) |
 ## Topological Sort
 |  |
 | ------- |
