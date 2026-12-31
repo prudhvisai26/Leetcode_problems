@@ -272,6 +272,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0208-implement-trie-prefix-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/0208-implement-trie-prefix-tree) |
 | [0380-insert-delete-getrandom-o1](./22-Design/0380-insert-delete-getrandom-o1) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/prudhvisai26/Leetcode_problems/tree/master/2053-kth-distinct-string-in-an-array) |
 ## String
 |  |
 | ------- |
@@ -282,6 +283,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0208-implement-trie-prefix-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/0211-design-add-and-search-words-data-structure) |
 | [1268-search-suggestions-system](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/1268-search-suggestions-system) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/prudhvisai26/Leetcode_problems/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Sliding Window
 |  |
 | ------- |
@@ -324,9 +326,10 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0622-design-circular-queue](https://github.com/prudhvisai26/Leetcode_problems/tree/master/09-Queue-and-Deque/0622-design-circular-queue) |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/prudhvisai26/Leetcode_problems/tree/master/09-Queue-and-Deque/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
 | [0239-sliding-window-maximum](https://github.com/prudhvisai26/Leetcode_problems/tree/master/09-Queue-and-Deque/0239-sliding-window-maximum) |
+| [1268-search-suggestions-system](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/1268-search-suggestions-system) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/prudhvisai26/Leetcode_problems/tree/master/14-Topological-Sort/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [0380-insert-delete-getrandom-o1](./22-Design/0380-insert-delete-getrandom-o1) |
-| [1268-search-suggestions-system](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/1268-search-suggestions-system) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/prudhvisai26/Leetcode_problems/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Binary Search
 |  |
 | ------- |
@@ -528,4 +531,8 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0208-implement-trie-prefix-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/0211-design-add-and-search-words-data-structure) |
 | [1268-search-suggestions-system](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/1268-search-suggestions-system) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/prudhvisai26/Leetcode_problems/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
