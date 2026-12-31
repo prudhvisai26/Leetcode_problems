@@ -2,7 +2,7 @@
 
 ## 📊 DSA Progress Tracker
 
-**Total Problems Solved: 71**
+**Total Problems Solved: 72**
 
 | Pattern | Topic | Problems Solved | Solutions | Notes |
 |---|---|---:|---|---|
@@ -18,7 +18,7 @@
 | 10 | Binary Trees | 5 | [View Solutions](./10-Binary-Trees/) | [📖 Read Notes](./10-Binary-Trees/README.md) |
 | 11 | Binary Search Trees | 2 | [View Solutions](./11-Binary-Search-Trees/) | [📖 Read Notes](./11-Binary-Search-Trees/README.md) |
 | 12 | Tries | 3 | [View Solutions](./12-Tries/) | [📖 Read Notes](./12-Tries/README.md) |
-| 13 | Graphs, BFS and DFS | 2 | [View Solutions](./13-Graphs-BFS-and-DFS/) | Coming Soon |
+| 13 | Graphs, BFS and DFS | 3 | [View Solutions](./13-Graphs-BFS-and-DFS/) | Coming Soon |
 | 14 | Topological Sort | 1 | [View Solutions](./14-Topological-Sort/) | Coming Soon |
 | 15 | Union Find | 0 | [View Solutions](./15-Union-Find/) | Coming Soon |
 | 16 | Shortest Path and Minimum Spanning Tree | 0 | [View Solutions](./16-Shortest-Path-and-MST/) | Coming Soon |
@@ -195,10 +195,11 @@
 </details>
 
 <details>
-<summary><b>13. Graphs, BFS and DFS (2 Problems)</b></summary>
+<summary><b>13. Graphs, BFS and DFS (3 Problems)</b></summary>
 
 | # | Problem | Solution |
 |---:|---|---|
+| 200 | [Number Of Islands](https://leetcode.com/problems/number-of-islands/) | [💻 Code](./13-Graphs-BFS-and-DFS/0200-number-of-islands/) |
 | 733 | [Flood Fill](https://leetcode.com/problems/flood-fill/) | [💻 Code](./13-Graphs-BFS-and-DFS/0733-flood-fill/) |
 | 2097 | [Valid Arrangement Of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) | [💻 Code](./13-Graphs-BFS-and-DFS/2097-valid-arrangement-of-pairs/) |
 
@@ -331,7 +332,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [1268-search-suggestions-system](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/1268-search-suggestions-system) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/prudhvisai26/Leetcode_problems/tree/master/14-Topological-Sort/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [0380-insert-delete-getrandom-o1](./22-Design/0380-insert-delete-getrandom-o1) |
-| [0200-number-of-islands](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0200-number-of-islands) |
+| [0200-number-of-islands](https://github.com/prudhvisai26/Leetcode_problems/tree/master/13-Graphs-BFS-and-DFS/0200-number-of-islands) |
 ## Binary Search
 |  |
 | ------- |
@@ -412,7 +413,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](./05-Arrays-and-Strings/0128-longest-consecutive-sequence) |
-| [0200-number-of-islands](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0200-number-of-islands) |
+| [0200-number-of-islands](https://github.com/prudhvisai26/Leetcode_problems/tree/master/13-Graphs-BFS-and-DFS/0200-number-of-islands) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -437,7 +438,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 |  |
 | ------- |
 | [0036-valid-sudoku](./05-Arrays-and-Strings/0036-valid-sudoku) |
-| [0200-number-of-islands](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0200-number-of-islands) |
+| [0200-number-of-islands](https://github.com/prudhvisai26/Leetcode_problems/tree/master/13-Graphs-BFS-and-DFS/0200-number-of-islands) |
 ## Queue
 |  |
 | ------- |
@@ -480,7 +481,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0102-binary-tree-level-order-traversal](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0102-binary-tree-level-order-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0199-binary-tree-right-side-view) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0987-vertical-order-traversal-of-a-binary-tree) |
-| [0200-number-of-islands](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0200-number-of-islands) |
+| [0200-number-of-islands](https://github.com/prudhvisai26/Leetcode_problems/tree/master/13-Graphs-BFS-and-DFS/0200-number-of-islands) |
 ## Binary Tree
 |  |
 | ------- |
@@ -501,7 +502,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0098-validate-binary-search-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/11-Binary-Search-Trees/0098-validate-binary-search-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/prudhvisai26/Leetcode_problems/tree/master/11-Binary-Search-Trees/0230-kth-smallest-element-in-a-bst) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/0211-design-add-and-search-words-data-structure) |
-| [0200-number-of-islands](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0200-number-of-islands) |
+| [0200-number-of-islands](https://github.com/prudhvisai26/Leetcode_problems/tree/master/13-Graphs-BFS-and-DFS/0200-number-of-islands) |
 ## Binary Lifting
 |  |
 | ------- |
