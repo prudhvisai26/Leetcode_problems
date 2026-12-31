@@ -330,9 +330,10 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/prudhvisai26/Leetcode_problems/tree/master/09-Queue-and-Deque/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
 | [0239-sliding-window-maximum](https://github.com/prudhvisai26/Leetcode_problems/tree/master/09-Queue-and-Deque/0239-sliding-window-maximum) |
 | [1268-search-suggestions-system](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/1268-search-suggestions-system) |
+| [0200-number-of-islands](https://github.com/prudhvisai26/Leetcode_problems/tree/master/13-Graphs-BFS-and-DFS/0200-number-of-islands) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/prudhvisai26/Leetcode_problems/tree/master/14-Topological-Sort/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [0380-insert-delete-getrandom-o1](./22-Design/0380-insert-delete-getrandom-o1) |
-| [0200-number-of-islands](https://github.com/prudhvisai26/Leetcode_problems/tree/master/13-Graphs-BFS-and-DFS/0200-number-of-islands) |
+| [0994-rotting-oranges](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0994-rotting-oranges) |
 ## Binary Search
 |  |
 | ------- |
@@ -439,6 +440,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | ------- |
 | [0036-valid-sudoku](./05-Arrays-and-Strings/0036-valid-sudoku) |
 | [0200-number-of-islands](https://github.com/prudhvisai26/Leetcode_problems/tree/master/13-Graphs-BFS-and-DFS/0200-number-of-islands) |
+| [0994-rotting-oranges](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0994-rotting-oranges) |
 ## Queue
 |  |
 | ------- |
@@ -482,6 +484,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0199-binary-tree-right-side-view](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0199-binary-tree-right-side-view) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0200-number-of-islands](https://github.com/prudhvisai26/Leetcode_problems/tree/master/13-Graphs-BFS-and-DFS/0200-number-of-islands) |
+| [0994-rotting-oranges](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0994-rotting-oranges) |
 ## Binary Tree
 |  |
 | ------- |
