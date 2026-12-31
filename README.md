@@ -2,7 +2,7 @@
 
 ## 📊 DSA Progress Tracker
 
-**Total Problems Solved: 76**
+**Total Problems Solved: 77**
 
 | Pattern | Topic | Problems Solved | Solutions | Notes |
 |---|---|---:|---|---|
@@ -12,7 +12,7 @@
 | 04 | Merge Intervals | 4 | [View Solutions](./04-Merge-Intervals/) | [📖 Read Notes](./04-Merge-Intervals/README.md) |
 | 05 | Arrays and Strings | 15 | [View Solutions](./05-Arrays-and-Strings/) | [📖 Read Notes](./05-Arrays-and-Strings/README.md) |
 | 06 | Linked Lists | 2 | [View Solutions](./06-Linked-Lists/) | [📖 Read Notes](./06-Linked-Lists/README.md) |
-| 07 | Stack and Monotonic Stack | 7 | [View Solutions](./07-Stack/) | [📖 Read Notes](./07-Stack/README.md) |
+| 07 | Stack and Monotonic Stack | 8 | [View Solutions](./07-Stack/) | [📖 Read Notes](./07-Stack/README.md) |
 | 08 | Binary Search | 8 | [View Solutions](./08-Binary-Search/) | [📖 Read Notes](./08-Binary-Search/README.md) |
 | 09 | Queue and Monotonic Deque | 4 | [View Solutions](./09-Queue-and-Deque/) | [📖 Read Notes](./09-Queue-and-Deque/README.md) |
 | 10 | Binary Trees | 5 | [View Solutions](./10-Binary-Trees/) | [📖 Read Notes](./10-Binary-Trees/README.md) |
@@ -119,7 +119,7 @@
 </details>
 
 <details>
-<summary><b>07. Stack and Monotonic Stack (7 Problems)</b></summary>
+<summary><b>07. Stack and Monotonic Stack (8 Problems)</b></summary>
 
 | # | Problem | Solution |
 |---:|---|---|
@@ -129,6 +129,7 @@
 | 739 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | [💻 Code](./07-Stack/0739-daily-temperatures/) |
 | 901 | [Online Stock Span](https://leetcode.com/problems/online-stock-span/) | [💻 Code](./07-Stack/0901-online-stock-span/) |
 | 962 | [Maximum Width Ramp](https://leetcode.com/problems/maximum-width-ramp/) | [💻 Code](./07-Stack/0962-maximum-width-ramp/) |
+| 1944 | [Number Of Visible People In A Queue](https://leetcode.com/problems/number-of-visible-people-in-a-queue/) | [💻 Code](./07-Stack/1944-number-of-visible-people-in-a-queue/) |
 | 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | [💻 Code](./07-Stack/3561-resulting-string-after-adjacent-removals/) |
 
 </details>
@@ -342,7 +343,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0994-rotting-oranges](https://github.com/prudhvisai26/Leetcode_problems/tree/master/13-Graphs-BFS-and-DFS/0994-rotting-oranges) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/prudhvisai26/Leetcode_problems/tree/master/14-Topological-Sort/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [0380-insert-delete-getrandom-o1](./22-Design/0380-insert-delete-getrandom-o1) |
-| [1944-number-of-visible-people-in-a-queue](https://github.com/prudhvisai26/Leetcode_problems/tree/master/1944-number-of-visible-people-in-a-queue) |
+| [1944-number-of-visible-people-in-a-queue](https://github.com/prudhvisai26/Leetcode_problems/tree/master/07-Stack/1944-number-of-visible-people-in-a-queue) |
 ## Binary Search
 |  |
 | ------- |
@@ -384,12 +385,12 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | ------- |
 | [0042-trapping-rain-water](./02-Two-Pointers/0042-trapping-rain-water) |
 | [0143-reorder-list](./03-Fast-and-Slow-Pointers/0143-reorder-list) |
-| [1944-number-of-visible-people-in-a-queue](https://github.com/prudhvisai26/Leetcode_problems/tree/master/1944-number-of-visible-people-in-a-queue) |
+| [1944-number-of-visible-people-in-a-queue](https://github.com/prudhvisai26/Leetcode_problems/tree/master/07-Stack/1944-number-of-visible-people-in-a-queue) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0042-trapping-rain-water](./02-Two-Pointers/0042-trapping-rain-water) |
-| [1944-number-of-visible-people-in-a-queue](https://github.com/prudhvisai26/Leetcode_problems/tree/master/1944-number-of-visible-people-in-a-queue) |
+| [1944-number-of-visible-people-in-a-queue](https://github.com/prudhvisai26/Leetcode_problems/tree/master/07-Stack/1944-number-of-visible-people-in-a-queue) |
 ## Linked List
 |  |
 | ------- |
