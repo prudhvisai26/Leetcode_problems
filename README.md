@@ -2,11 +2,11 @@
 
 ## 📊 DSA Progress Tracker
 
-**Total Problems Solved: 75**
+**Total Problems Solved: 76**
 
 | Pattern | Topic | Problems Solved | Solutions | Notes |
 |---|---|---:|---|---|
-| 01 | Sliding Window | 6 | [View Solutions](./01-Sliding-Window/) | [📖 Read Notes](./01-Sliding-Window/README.md) |
+| 01 | Sliding Window | 7 | [View Solutions](./01-Sliding-Window/) | [📖 Read Notes](./01-Sliding-Window/README.md) |
 | 02 | Two Pointers | 6 | [View Solutions](./02-Two-Pointers/) | [📖 Read Notes](./02-Two-Pointers/README.md) |
 | 03 | Fast and Slow Pointers | 5 | [View Solutions](./03-Fast-and-Slow-Pointers/) | [📖 Read Notes](./03-Fast-and-Slow-Pointers/README.md) |
 | 04 | Merge Intervals | 4 | [View Solutions](./04-Merge-Intervals/) | [📖 Read Notes](./04-Merge-Intervals/README.md) |
@@ -32,7 +32,7 @@
 ## 📚 All Solved Problems
 
 <details>
-<summary><b>01. Sliding Window (6 Problems)</b></summary>
+<summary><b>01. Sliding Window (7 Problems)</b></summary>
 
 | # | Problem | Solution |
 |---:|---|---|
@@ -40,6 +40,7 @@
 | 76 | [Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/) | [💻 Code](./01-Sliding-Window/0076-minimum-window-substring/) |
 | 209 | [Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/) | [💻 Code](./01-Sliding-Window/0209-minimum-size-subarray-sum/) |
 | 424 | [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | [💻 Code](./01-Sliding-Window/0424-longest-repeating-character-replacement/) |
+| 438 | [Find All Anagrams In A String](https://leetcode.com/problems/find-all-anagrams-in-a-string/) | [💻 Code](./01-Sliding-Window/0438-find-all-anagrams-in-a-string/) |
 | 643 | [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | [💻 Code](./01-Sliding-Window/0643-maximum-average-subarray-i/) |
 | 1004 | [Max Consecutive Ones Iii](https://leetcode.com/problems/max-consecutive-ones-iii/) | [💻 Code](./01-Sliding-Window/1004-max-consecutive-ones-iii/) |
 
@@ -279,7 +280,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0208-implement-trie-prefix-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/0208-implement-trie-prefix-tree) |
 | [0133-clone-graph](https://github.com/prudhvisai26/Leetcode_problems/tree/master/13-Graphs-BFS-and-DFS/0133-clone-graph) |
 | [0380-insert-delete-getrandom-o1](./22-Design/0380-insert-delete-getrandom-o1) |
-| [0438-find-all-anagrams-in-a-string](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0438-find-all-anagrams-in-a-string](https://github.com/prudhvisai26/Leetcode_problems/tree/master/01-Sliding-Window/0438-find-all-anagrams-in-a-string) |
 ## String
 |  |
 | ------- |
@@ -291,14 +292,14 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0208-implement-trie-prefix-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/0211-design-add-and-search-words-data-structure) |
 | [1268-search-suggestions-system](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/1268-search-suggestions-system) |
-| [0438-find-all-anagrams-in-a-string](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0438-find-all-anagrams-in-a-string](https://github.com/prudhvisai26/Leetcode_problems/tree/master/01-Sliding-Window/0438-find-all-anagrams-in-a-string) |
 ## Sliding Window
 |  |
 | ------- |
 | [0076-minimum-window-substring](./01-Sliding-Window/0076-minimum-window-substring) |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/prudhvisai26/Leetcode_problems/tree/master/09-Queue-and-Deque/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
 | [0239-sliding-window-maximum](https://github.com/prudhvisai26/Leetcode_problems/tree/master/09-Queue-and-Deque/0239-sliding-window-maximum) |
-| [0438-find-all-anagrams-in-a-string](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0438-find-all-anagrams-in-a-string](https://github.com/prudhvisai26/Leetcode_problems/tree/master/01-Sliding-Window/0438-find-all-anagrams-in-a-string) |
 ## Two Pointers
 |  |
 | ------- |
