@@ -352,6 +352,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0167-two-sum-ii-input-array-is-sorted](./02-Two-Pointers/0167-two-sum-ii-input-array-is-sorted) |
 | [0287-find-the-duplicate-number](./03-Fast-and-Slow-Pointers/0287-find-the-duplicate-number) |
 | [1268-search-suggestions-system](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/1268-search-suggestions-system) |
+| [0278-first-bad-version](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0278-first-bad-version) |
 ## Sorting
 |  |
 | ------- |
@@ -575,4 +576,8 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/prudhvisai26/Leetcode_problems/tree/master/14-Topological-Sort/0207-course-schedule) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
