@@ -2,7 +2,7 @@
 
 ## 📊 DSA Progress Tracker
 
-**Total Problems Solved: 78**
+**Total Problems Solved: 79**
 
 | Pattern | Topic | Problems Solved | Solutions | Notes |
 |---|---|---:|---|---|
@@ -19,7 +19,7 @@
 | 11 | Binary Search Trees | 2 | [View Solutions](./11-Binary-Search-Trees/) | [📖 Read Notes](./11-Binary-Search-Trees/README.md) |
 | 12 | Tries | 3 | [View Solutions](./12-Tries/) | [📖 Read Notes](./12-Tries/README.md) |
 | 13 | Graphs, BFS and DFS | 6 | [View Solutions](./13-Graphs-BFS-and-DFS/) | [📖 Read Notes](./13-Graphs-BFS-and-DFS/README.md) |
-| 14 | Topological Sort | 2 | [View Solutions](./14-Topological-Sort/) | Coming Soon |
+| 14 | Topological Sort | 3 | [View Solutions](./14-Topological-Sort/) | Coming Soon |
 | 15 | Union Find | 0 | [View Solutions](./15-Union-Find/) | Coming Soon |
 | 16 | Shortest Path and Minimum Spanning Tree | 0 | [View Solutions](./16-Shortest-Path-and-MST/) | Coming Soon |
 | 17 | Heap and Priority Queue | 0 | [View Solutions](./17-Heap-and-Priority-Queue/) | Coming Soon |
@@ -211,11 +211,12 @@
 </details>
 
 <details>
-<summary><b>14. Topological Sort (2 Problems)</b></summary>
+<summary><b>14. Topological Sort (3 Problems)</b></summary>
 
 | # | Problem | Solution |
 |---:|---|---|
 | 207 | [Course Schedule](https://leetcode.com/problems/course-schedule/) | [💻 Code](./14-Topological-Sort/0207-course-schedule/) |
+| 210 | [Course Schedule Ii](https://leetcode.com/problems/course-schedule-ii/) | [💻 Code](./14-Topological-Sort/0210-course-schedule-ii/) |
 | 3530 | [Maximum Profit From Valid Topological Order In Dag](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/) | [💻 Code](./14-Topological-Sort/3530-maximum-profit-from-valid-topological-order-in-dag/) |
 
 </details>
@@ -500,7 +501,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0994-rotting-oranges](https://github.com/prudhvisai26/Leetcode_problems/tree/master/13-Graphs-BFS-and-DFS/0994-rotting-oranges) |
 | [0133-clone-graph](https://github.com/prudhvisai26/Leetcode_problems/tree/master/13-Graphs-BFS-and-DFS/0133-clone-graph) |
 | [0207-course-schedule](https://github.com/prudhvisai26/Leetcode_problems/tree/master/14-Topological-Sort/0207-course-schedule) |
-| [0210-course-schedule-ii](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0210-course-schedule-ii) |
+| [0210-course-schedule-ii](https://github.com/prudhvisai26/Leetcode_problems/tree/master/14-Topological-Sort/0210-course-schedule-ii) |
 ## Binary Tree
 |  |
 | ------- |
@@ -524,7 +525,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0200-number-of-islands](https://github.com/prudhvisai26/Leetcode_problems/tree/master/13-Graphs-BFS-and-DFS/0200-number-of-islands) |
 | [0133-clone-graph](https://github.com/prudhvisai26/Leetcode_problems/tree/master/13-Graphs-BFS-and-DFS/0133-clone-graph) |
 | [0207-course-schedule](https://github.com/prudhvisai26/Leetcode_problems/tree/master/14-Topological-Sort/0207-course-schedule) |
-| [0210-course-schedule-ii](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0210-course-schedule-ii) |
+| [0210-course-schedule-ii](https://github.com/prudhvisai26/Leetcode_problems/tree/master/14-Topological-Sort/0210-course-schedule-ii) |
 ## Binary Lifting
 |  |
 | ------- |
@@ -544,13 +545,13 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0133-clone-graph](https://github.com/prudhvisai26/Leetcode_problems/tree/master/13-Graphs-BFS-and-DFS/0133-clone-graph) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/prudhvisai26/Leetcode_problems/tree/master/14-Topological-Sort/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [0207-course-schedule](https://github.com/prudhvisai26/Leetcode_problems/tree/master/14-Topological-Sort/0207-course-schedule) |
-| [0210-course-schedule-ii](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0210-course-schedule-ii) |
+| [0210-course-schedule-ii](https://github.com/prudhvisai26/Leetcode_problems/tree/master/14-Topological-Sort/0210-course-schedule-ii) |
 ## Topological Sort
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/prudhvisai26/Leetcode_problems/tree/master/14-Topological-Sort/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [0207-course-schedule](https://github.com/prudhvisai26/Leetcode_problems/tree/master/14-Topological-Sort/0207-course-schedule) |
-| [0210-course-schedule-ii](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0210-course-schedule-ii) |
+| [0210-course-schedule-ii](https://github.com/prudhvisai26/Leetcode_problems/tree/master/14-Topological-Sort/0210-course-schedule-ii) |
 ## Bitmask
 |  |
 | ------- |
