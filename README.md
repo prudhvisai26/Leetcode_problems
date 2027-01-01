@@ -19,7 +19,7 @@
 | 11 | Binary Search Trees | 2 | [View Solutions](./11-Binary-Search-Trees/) | [📖 Read Notes](./11-Binary-Search-Trees/README.md) |
 | 12 | Tries | 3 | [View Solutions](./12-Tries/) | [📖 Read Notes](./12-Tries/README.md) |
 | 13 | Graphs, BFS and DFS | 6 | [View Solutions](./13-Graphs-BFS-and-DFS/) | [📖 Read Notes](./13-Graphs-BFS-and-DFS/README.md) |
-| 14 | Topological Sort | 3 | [View Solutions](./14-Topological-Sort/) | Coming Soon |
+| 14 | Topological Sort | 3 | [View Solutions](./14-Topological-Sort/) | [📖 Read Notes](./14-Topological-Sort/README.md) |
 | 15 | Union Find | 0 | [View Solutions](./15-Union-Find/) | Coming Soon |
 | 16 | Shortest Path and Minimum Spanning Tree | 0 | [View Solutions](./16-Shortest-Path-and-MST/) | Coming Soon |
 | 17 | Heap and Priority Queue | 0 | [View Solutions](./17-Heap-and-Priority-Queue/) | Coming Soon |
