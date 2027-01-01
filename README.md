@@ -2,7 +2,7 @@
 
 ## 📊 DSA Progress Tracker
 
-**Total Problems Solved: 79**
+**Total Problems Solved: 80**
 
 | Pattern | Topic | Problems Solved | Solutions | Notes |
 |---|---|---:|---|---|
@@ -13,7 +13,7 @@
 | 05 | Arrays and Strings | 15 | [View Solutions](./05-Arrays-and-Strings/) | [📖 Read Notes](./05-Arrays-and-Strings/README.md) |
 | 06 | Linked Lists | 2 | [View Solutions](./06-Linked-Lists/) | [📖 Read Notes](./06-Linked-Lists/README.md) |
 | 07 | Stack and Monotonic Stack | 8 | [View Solutions](./07-Stack/) | [📖 Read Notes](./07-Stack/README.md) |
-| 08 | Binary Search | 8 | [View Solutions](./08-Binary-Search/) | [📖 Read Notes](./08-Binary-Search/README.md) |
+| 08 | Binary Search | 9 | [View Solutions](./08-Binary-Search/) | [📖 Read Notes](./08-Binary-Search/README.md) |
 | 09 | Queue and Monotonic Deque | 4 | [View Solutions](./09-Queue-and-Deque/) | [📖 Read Notes](./09-Queue-and-Deque/README.md) |
 | 10 | Binary Trees | 5 | [View Solutions](./10-Binary-Trees/) | [📖 Read Notes](./10-Binary-Trees/README.md) |
 | 11 | Binary Search Trees | 2 | [View Solutions](./11-Binary-Search-Trees/) | [📖 Read Notes](./11-Binary-Search-Trees/README.md) |
@@ -135,7 +135,7 @@
 </details>
 
 <details>
-<summary><b>08. Binary Search (8 Problems)</b></summary>
+<summary><b>08. Binary Search (9 Problems)</b></summary>
 
 | # | Problem | Solution |
 |---:|---|---|
@@ -143,6 +143,7 @@
 | 34 | [Find First And Last Position Of Element In Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | [💻 Code](./08-Binary-Search/0034-find-first-and-last-position-of-element-in-sorted-array/) |
 | 74 | [Search A 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | [💻 Code](./08-Binary-Search/0074-search-a-2d-matrix/) |
 | 153 | [Find Minimum In Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | [💻 Code](./08-Binary-Search/0153-find-minimum-in-rotated-sorted-array/) |
+| 278 | [First Bad Version](https://leetcode.com/problems/first-bad-version/) | [💻 Code](./08-Binary-Search/0278-first-bad-version/) |
 | 875 | [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) | [💻 Code](./08-Binary-Search/0875-koko-eating-bananas/) |
 | 1011 | [Capacity To Ship Packages Within D Days](https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/) | [💻 Code](./08-Binary-Search/1011-capacity-to-ship-packages-within-d-days/) |
 | 1201 | [Ugly Number Iii](https://leetcode.com/problems/ugly-number-iii/) | [💻 Code](./08-Binary-Search/1201-ugly-number-iii/) |
@@ -352,7 +353,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0167-two-sum-ii-input-array-is-sorted](./02-Two-Pointers/0167-two-sum-ii-input-array-is-sorted) |
 | [0287-find-the-duplicate-number](./03-Fast-and-Slow-Pointers/0287-find-the-duplicate-number) |
 | [1268-search-suggestions-system](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/1268-search-suggestions-system) |
-| [0278-first-bad-version](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0278-first-bad-version) |
+| [0278-first-bad-version](https://github.com/prudhvisai26/Leetcode_problems/tree/master/08-Binary-Search/0278-first-bad-version) |
 ## Sorting
 |  |
 | ------- |
@@ -579,5 +580,5 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 ## Interactive
 |  |
 | ------- |
-| [0278-first-bad-version](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0278-first-bad-version) |
+| [0278-first-bad-version](https://github.com/prudhvisai26/Leetcode_problems/tree/master/08-Binary-Search/0278-first-bad-version) |
 <!---LeetCode Topics End-->
