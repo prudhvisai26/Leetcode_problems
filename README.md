@@ -294,8 +294,8 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0208-implement-trie-prefix-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/0208-implement-trie-prefix-tree) |
 | [0133-clone-graph](https://github.com/prudhvisai26/Leetcode_problems/tree/master/13-Graphs-BFS-and-DFS/0133-clone-graph) |
-| [0380-insert-delete-getrandom-o1](./22-Design/0380-insert-delete-getrandom-o1) |
 | [0347-top-k-frequent-elements](https://github.com/prudhvisai26/Leetcode_problems/tree/master/17-Heap-and-Priority-Queue/0347-top-k-frequent-elements) |
+| [0380-insert-delete-getrandom-o1](./22-Design/0380-insert-delete-getrandom-o1) |
 ## String
 |  |
 | ------- |
@@ -358,8 +358,9 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0994-rotting-oranges](https://github.com/prudhvisai26/Leetcode_problems/tree/master/13-Graphs-BFS-and-DFS/0994-rotting-oranges) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/prudhvisai26/Leetcode_problems/tree/master/14-Topological-Sort/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [0215-kth-largest-element-in-an-array](https://github.com/prudhvisai26/Leetcode_problems/tree/master/17-Heap-and-Priority-Queue/0215-kth-largest-element-in-an-array) |
-| [0380-insert-delete-getrandom-o1](./22-Design/0380-insert-delete-getrandom-o1) |
 | [0347-top-k-frequent-elements](https://github.com/prudhvisai26/Leetcode_problems/tree/master/17-Heap-and-Priority-Queue/0347-top-k-frequent-elements) |
+| [0380-insert-delete-getrandom-o1](./22-Design/0380-insert-delete-getrandom-o1) |
+| [0973-k-closest-points-to-origin](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0973-k-closest-points-to-origin) |
 ## Binary Search
 |  |
 | ------- |
@@ -378,6 +379,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [1268-search-suggestions-system](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/1268-search-suggestions-system) |
 | [0215-kth-largest-element-in-an-array](https://github.com/prudhvisai26/Leetcode_problems/tree/master/17-Heap-and-Priority-Queue/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/prudhvisai26/Leetcode_problems/tree/master/17-Heap-and-Priority-Queue/0347-top-k-frequent-elements) |
+| [0973-k-closest-points-to-origin](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0973-k-closest-points-to-origin) |
 ## Greedy
 |  |
 | ------- |
@@ -455,6 +457,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 |  |
 | ------- |
 | [0380-insert-delete-getrandom-o1](./22-Design/0380-insert-delete-getrandom-o1) |
+| [0973-k-closest-points-to-origin](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0973-k-closest-points-to-origin) |
 ## Design
 |  |
 | ------- |
@@ -487,6 +490,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [1268-search-suggestions-system](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/1268-search-suggestions-system) |
 | [0215-kth-largest-element-in-an-array](https://github.com/prudhvisai26/Leetcode_problems/tree/master/17-Heap-and-Priority-Queue/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/prudhvisai26/Leetcode_problems/tree/master/17-Heap-and-Priority-Queue/0347-top-k-frequent-elements) |
+| [0973-k-closest-points-to-origin](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0973-k-closest-points-to-origin) |
 ## Ordered Set
 |  |
 | ------- |
@@ -604,13 +608,23 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/prudhvisai26/Leetcode_problems/tree/master/17-Heap-and-Priority-Queue/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/prudhvisai26/Leetcode_problems/tree/master/17-Heap-and-Priority-Queue/0347-top-k-frequent-elements) |
+| [0973-k-closest-points-to-origin](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0973-k-closest-points-to-origin) |
 ## Quickselect
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/prudhvisai26/Leetcode_problems/tree/master/17-Heap-and-Priority-Queue/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/prudhvisai26/Leetcode_problems/tree/master/17-Heap-and-Priority-Queue/0347-top-k-frequent-elements) |
+| [0973-k-closest-points-to-origin](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0973-k-closest-points-to-origin) |
 ## Bucket Sort
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/prudhvisai26/Leetcode_problems/tree/master/17-Heap-and-Priority-Queue/0347-top-k-frequent-elements) |
+## Geometry
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0973-k-closest-points-to-origin) |
+## K-D Tree
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0973-k-closest-points-to-origin) |
 <!---LeetCode Topics End-->
