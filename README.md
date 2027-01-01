@@ -2,7 +2,7 @@
 
 ## 📊 DSA Progress Tracker
 
-**Total Problems Solved: 81**
+**Total Problems Solved: 82**
 
 | Pattern | Topic | Problems Solved | Solutions | Notes |
 |---|---|---:|---|---|
@@ -22,7 +22,7 @@
 | 14 | Topological Sort | 3 | [View Solutions](./14-Topological-Sort/) | [📖 Read Notes](./14-Topological-Sort/README.md) |
 | 15 | Union Find | 0 | [View Solutions](./15-Union-Find/) | Coming Soon |
 | 16 | Shortest Path and Minimum Spanning Tree | 0 | [View Solutions](./16-Shortest-Path-and-MST/) | Coming Soon |
-| 17 | Heap and Priority Queue | 1 | [View Solutions](./17-Heap-and-Priority-Queue/) | Coming Soon |
+| 17 | Heap and Priority Queue | 2 | [View Solutions](./17-Heap-and-Priority-Queue/) | Coming Soon |
 | 18 | Backtracking | 0 | [View Solutions](./18-Backtracking/) | Coming Soon |
 | 19 | Dynamic Programming | 0 | [View Solutions](./19-Dynamic-Programming/) | Coming Soon |
 | 20 | Greedy | 0 | [View Solutions](./20-Greedy/) | Coming Soon |
@@ -223,11 +223,12 @@
 </details>
 
 <details>
-<summary><b>17. Heap and Priority Queue (1 Problems)</b></summary>
+<summary><b>17. Heap and Priority Queue (2 Problems)</b></summary>
 
 | # | Problem | Solution |
 |---:|---|---|
 | 215 | [Kth Largest Element In An Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | [💻 Code](./17-Heap-and-Priority-Queue/0215-kth-largest-element-in-an-array/) |
+| 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | [💻 Code](./17-Heap-and-Priority-Queue/0347-top-k-frequent-elements/) |
 
 </details>
 
@@ -294,7 +295,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0208-implement-trie-prefix-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/0208-implement-trie-prefix-tree) |
 | [0133-clone-graph](https://github.com/prudhvisai26/Leetcode_problems/tree/master/13-Graphs-BFS-and-DFS/0133-clone-graph) |
 | [0380-insert-delete-getrandom-o1](./22-Design/0380-insert-delete-getrandom-o1) |
-| [0347-top-k-frequent-elements](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0347-top-k-frequent-elements) |
+| [0347-top-k-frequent-elements](https://github.com/prudhvisai26/Leetcode_problems/tree/master/17-Heap-and-Priority-Queue/0347-top-k-frequent-elements) |
 ## String
 |  |
 | ------- |
@@ -358,7 +359,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/prudhvisai26/Leetcode_problems/tree/master/14-Topological-Sort/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [0215-kth-largest-element-in-an-array](https://github.com/prudhvisai26/Leetcode_problems/tree/master/17-Heap-and-Priority-Queue/0215-kth-largest-element-in-an-array) |
 | [0380-insert-delete-getrandom-o1](./22-Design/0380-insert-delete-getrandom-o1) |
-| [0347-top-k-frequent-elements](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0347-top-k-frequent-elements) |
+| [0347-top-k-frequent-elements](https://github.com/prudhvisai26/Leetcode_problems/tree/master/17-Heap-and-Priority-Queue/0347-top-k-frequent-elements) |
 ## Binary Search
 |  |
 | ------- |
@@ -376,7 +377,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1268-search-suggestions-system](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/1268-search-suggestions-system) |
 | [0215-kth-largest-element-in-an-array](https://github.com/prudhvisai26/Leetcode_problems/tree/master/17-Heap-and-Priority-Queue/0215-kth-largest-element-in-an-array) |
-| [0347-top-k-frequent-elements](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0347-top-k-frequent-elements) |
+| [0347-top-k-frequent-elements](https://github.com/prudhvisai26/Leetcode_problems/tree/master/17-Heap-and-Priority-Queue/0347-top-k-frequent-elements) |
 ## Greedy
 |  |
 | ------- |
@@ -485,7 +486,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0239-sliding-window-maximum](https://github.com/prudhvisai26/Leetcode_problems/tree/master/09-Queue-and-Deque/0239-sliding-window-maximum) |
 | [1268-search-suggestions-system](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/1268-search-suggestions-system) |
 | [0215-kth-largest-element-in-an-array](https://github.com/prudhvisai26/Leetcode_problems/tree/master/17-Heap-and-Priority-Queue/0215-kth-largest-element-in-an-array) |
-| [0347-top-k-frequent-elements](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0347-top-k-frequent-elements) |
+| [0347-top-k-frequent-elements](https://github.com/prudhvisai26/Leetcode_problems/tree/master/17-Heap-and-Priority-Queue/0347-top-k-frequent-elements) |
 ## Ordered Set
 |  |
 | ------- |
@@ -589,7 +590,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/prudhvisai26/Leetcode_problems/tree/master/05-Arrays-and-Strings/2053-kth-distinct-string-in-an-array) |
-| [0347-top-k-frequent-elements](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0347-top-k-frequent-elements) |
+| [0347-top-k-frequent-elements](https://github.com/prudhvisai26/Leetcode_problems/tree/master/17-Heap-and-Priority-Queue/0347-top-k-frequent-elements) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
@@ -602,14 +603,14 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/prudhvisai26/Leetcode_problems/tree/master/17-Heap-and-Priority-Queue/0215-kth-largest-element-in-an-array) |
-| [0347-top-k-frequent-elements](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0347-top-k-frequent-elements) |
+| [0347-top-k-frequent-elements](https://github.com/prudhvisai26/Leetcode_problems/tree/master/17-Heap-and-Priority-Queue/0347-top-k-frequent-elements) |
 ## Quickselect
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/prudhvisai26/Leetcode_problems/tree/master/17-Heap-and-Priority-Queue/0215-kth-largest-element-in-an-array) |
-| [0347-top-k-frequent-elements](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0347-top-k-frequent-elements) |
+| [0347-top-k-frequent-elements](https://github.com/prudhvisai26/Leetcode_problems/tree/master/17-Heap-and-Priority-Queue/0347-top-k-frequent-elements) |
 ## Bucket Sort
 |  |
 | ------- |
-| [0347-top-k-frequent-elements](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0347-top-k-frequent-elements) |
+| [0347-top-k-frequent-elements](https://github.com/prudhvisai26/Leetcode_problems/tree/master/17-Heap-and-Priority-Queue/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
