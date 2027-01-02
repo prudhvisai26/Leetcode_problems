@@ -535,6 +535,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0098-validate-binary-search-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/11-Binary-Search-Trees/0098-validate-binary-search-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/prudhvisai26/Leetcode_problems/tree/master/11-Binary-Search-Trees/0230-kth-smallest-element-in-a-bst) |
+| [0437-path-sum-iii](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0437-path-sum-iii) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -558,6 +559,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0098-validate-binary-search-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/11-Binary-Search-Trees/0098-validate-binary-search-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/prudhvisai26/Leetcode_problems/tree/master/11-Binary-Search-Trees/0230-kth-smallest-element-in-a-bst) |
+| [0437-path-sum-iii](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0437-path-sum-iii) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -573,6 +575,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0207-course-schedule](https://github.com/prudhvisai26/Leetcode_problems/tree/master/14-Topological-Sort/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/prudhvisai26/Leetcode_problems/tree/master/14-Topological-Sort/0210-course-schedule-ii) |
 | [0684-redundant-connection](https://github.com/prudhvisai26/Leetcode_problems/tree/master/15-Union-Find/0684-redundant-connection) |
+| [0437-path-sum-iii](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0437-path-sum-iii) |
 ## Binary Lifting
 |  |
 | ------- |
