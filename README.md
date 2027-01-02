@@ -295,12 +295,12 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0049-group-anagrams](./05-Arrays-and-Strings/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](./05-Arrays-and-Strings/0128-longest-consecutive-sequence) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/prudhvisai26/Leetcode_problems/tree/master/05-Arrays-and-Strings/2053-kth-distinct-string-in-an-array) |
+| [1796-second-largest-digit-in-a-string](https://github.com/prudhvisai26/Leetcode_problems/tree/master/05-Arrays-and-Strings/1796-second-largest-digit-in-a-string) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0208-implement-trie-prefix-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/0208-implement-trie-prefix-tree) |
 | [0133-clone-graph](https://github.com/prudhvisai26/Leetcode_problems/tree/master/13-Graphs-BFS-and-DFS/0133-clone-graph) |
 | [0347-top-k-frequent-elements](https://github.com/prudhvisai26/Leetcode_problems/tree/master/17-Heap-and-Priority-Queue/0347-top-k-frequent-elements) |
 | [0380-insert-delete-getrandom-o1](./22-Design/0380-insert-delete-getrandom-o1) |
-| [1796-second-largest-digit-in-a-string](https://github.com/prudhvisai26/Leetcode_problems/tree/master/05-Arrays-and-Strings/1796-second-largest-digit-in-a-string) |
 ## String
 |  |
 | ------- |
@@ -309,11 +309,11 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0125-valid-palindrome](./02-Two-Pointers/0125-valid-palindrome) |
 | [0049-group-anagrams](./05-Arrays-and-Strings/0049-group-anagrams) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/prudhvisai26/Leetcode_problems/tree/master/05-Arrays-and-Strings/2053-kth-distinct-string-in-an-array) |
+| [1796-second-largest-digit-in-a-string](https://github.com/prudhvisai26/Leetcode_problems/tree/master/05-Arrays-and-Strings/1796-second-largest-digit-in-a-string) |
 | [0649-dota2-senate](https://github.com/prudhvisai26/Leetcode_problems/tree/master/09-Queue-and-Deque/0649-dota2-senate) |
 | [0208-implement-trie-prefix-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/0211-design-add-and-search-words-data-structure) |
 | [1268-search-suggestions-system](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/1268-search-suggestions-system) |
-| [1796-second-largest-digit-in-a-string](https://github.com/prudhvisai26/Leetcode_problems/tree/master/05-Arrays-and-Strings/1796-second-largest-digit-in-a-string) |
 ## Sliding Window
 |  |
 | ------- |
@@ -457,6 +457,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | ------- |
 | [0128-longest-consecutive-sequence](./05-Arrays-and-Strings/0128-longest-consecutive-sequence) |
 | [0200-number-of-islands](https://github.com/prudhvisai26/Leetcode_problems/tree/master/13-Graphs-BFS-and-DFS/0200-number-of-islands) |
+| [0684-redundant-connection](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0684-redundant-connection) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -537,6 +538,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [1162-as-far-from-land-as-possible](https://github.com/prudhvisai26/Leetcode_problems/tree/master/13-Graphs-BFS-and-DFS/1162-as-far-from-land-as-possible) |
 | [0207-course-schedule](https://github.com/prudhvisai26/Leetcode_problems/tree/master/14-Topological-Sort/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/prudhvisai26/Leetcode_problems/tree/master/14-Topological-Sort/0210-course-schedule-ii) |
+| [0684-redundant-connection](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0684-redundant-connection) |
 ## Binary Tree
 |  |
 | ------- |
@@ -561,6 +563,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0133-clone-graph](https://github.com/prudhvisai26/Leetcode_problems/tree/master/13-Graphs-BFS-and-DFS/0133-clone-graph) |
 | [0207-course-schedule](https://github.com/prudhvisai26/Leetcode_problems/tree/master/14-Topological-Sort/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/prudhvisai26/Leetcode_problems/tree/master/14-Topological-Sort/0210-course-schedule-ii) |
+| [0684-redundant-connection](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0684-redundant-connection) |
 ## Binary Lifting
 |  |
 | ------- |
@@ -581,6 +584,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/prudhvisai26/Leetcode_problems/tree/master/14-Topological-Sort/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [0207-course-schedule](https://github.com/prudhvisai26/Leetcode_problems/tree/master/14-Topological-Sort/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/prudhvisai26/Leetcode_problems/tree/master/14-Topological-Sort/0210-course-schedule-ii) |
+| [0684-redundant-connection](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0684-redundant-connection) |
 ## Topological Sort
 |  |
 | ------- |
