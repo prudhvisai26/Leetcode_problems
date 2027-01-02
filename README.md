@@ -359,12 +359,12 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [1268-search-suggestions-system](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/1268-search-suggestions-system) |
 | [0200-number-of-islands](https://github.com/prudhvisai26/Leetcode_problems/tree/master/13-Graphs-BFS-and-DFS/0200-number-of-islands) |
 | [0994-rotting-oranges](https://github.com/prudhvisai26/Leetcode_problems/tree/master/13-Graphs-BFS-and-DFS/0994-rotting-oranges) |
+| [1162-as-far-from-land-as-possible](https://github.com/prudhvisai26/Leetcode_problems/tree/master/13-Graphs-BFS-and-DFS/1162-as-far-from-land-as-possible) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/prudhvisai26/Leetcode_problems/tree/master/14-Topological-Sort/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [0215-kth-largest-element-in-an-array](https://github.com/prudhvisai26/Leetcode_problems/tree/master/17-Heap-and-Priority-Queue/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/prudhvisai26/Leetcode_problems/tree/master/17-Heap-and-Priority-Queue/0347-top-k-frequent-elements) |
 | [0973-k-closest-points-to-origin](https://github.com/prudhvisai26/Leetcode_problems/tree/master/17-Heap-and-Priority-Queue/0973-k-closest-points-to-origin) |
 | [0380-insert-delete-getrandom-o1](./22-Design/0380-insert-delete-getrandom-o1) |
-| [1162-as-far-from-land-as-possible](https://github.com/prudhvisai26/Leetcode_problems/tree/master/13-Graphs-BFS-and-DFS/1162-as-far-from-land-as-possible) |
 ## Binary Search
 |  |
 | ------- |
@@ -404,8 +404,8 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0042-trapping-rain-water](./02-Two-Pointers/0042-trapping-rain-water) |
 | [0435-non-overlapping-intervals](./04-Merge-Intervals/0435-non-overlapping-intervals) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/prudhvisai26/Leetcode_problems/tree/master/10-Binary-Trees/0124-binary-tree-maximum-path-sum) |
-| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/prudhvisai26/Leetcode_problems/tree/master/14-Topological-Sort/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [1162-as-far-from-land-as-possible](https://github.com/prudhvisai26/Leetcode_problems/tree/master/13-Graphs-BFS-and-DFS/1162-as-far-from-land-as-possible) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/prudhvisai26/Leetcode_problems/tree/master/14-Topological-Sort/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Stack
 |  |
 | ------- |
@@ -531,9 +531,9 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0200-number-of-islands](https://github.com/prudhvisai26/Leetcode_problems/tree/master/13-Graphs-BFS-and-DFS/0200-number-of-islands) |
 | [0994-rotting-oranges](https://github.com/prudhvisai26/Leetcode_problems/tree/master/13-Graphs-BFS-and-DFS/0994-rotting-oranges) |
 | [0133-clone-graph](https://github.com/prudhvisai26/Leetcode_problems/tree/master/13-Graphs-BFS-and-DFS/0133-clone-graph) |
+| [1162-as-far-from-land-as-possible](https://github.com/prudhvisai26/Leetcode_problems/tree/master/13-Graphs-BFS-and-DFS/1162-as-far-from-land-as-possible) |
 | [0207-course-schedule](https://github.com/prudhvisai26/Leetcode_problems/tree/master/14-Topological-Sort/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/prudhvisai26/Leetcode_problems/tree/master/14-Topological-Sort/0210-course-schedule-ii) |
-| [1162-as-far-from-land-as-possible](https://github.com/prudhvisai26/Leetcode_problems/tree/master/13-Graphs-BFS-and-DFS/1162-as-far-from-land-as-possible) |
 ## Binary Tree
 |  |
 | ------- |
