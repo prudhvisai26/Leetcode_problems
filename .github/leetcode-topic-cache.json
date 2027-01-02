@@ -14,5 +14,12 @@
       "array",
       "prefix sum"
     ]
+  },
+  "second-largest-digit-in-a-string": {
+    "frontend_id": 1796,
+    "topics": [
+      "hash table",
+      "string"
+    ]
   }
 }

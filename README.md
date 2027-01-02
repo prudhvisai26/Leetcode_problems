@@ -2,7 +2,7 @@
 
 ## 📊 DSA Progress Tracker
 
-**Total Problems Solved: 85**
+**Total Problems Solved: 86**
 
 | Pattern | Topic | Problems Solved | Solutions | Notes |
 |---|---|---:|---|---|
@@ -10,7 +10,7 @@
 | 02 | Two Pointers | 6 | [View Solutions](./02-Two-Pointers/) | [📖 Read Notes](./02-Two-Pointers/README.md) |
 | 03 | Fast and Slow Pointers | 5 | [View Solutions](./03-Fast-and-Slow-Pointers/) | [📖 Read Notes](./03-Fast-and-Slow-Pointers/README.md) |
 | 04 | Merge Intervals | 4 | [View Solutions](./04-Merge-Intervals/) | [📖 Read Notes](./04-Merge-Intervals/README.md) |
-| 05 | Arrays and Strings | 15 | [View Solutions](./05-Arrays-and-Strings/) | [📖 Read Notes](./05-Arrays-and-Strings/README.md) |
+| 05 | Arrays and Strings | 16 | [View Solutions](./05-Arrays-and-Strings/) | [📖 Read Notes](./05-Arrays-and-Strings/README.md) |
 | 06 | Linked Lists | 2 | [View Solutions](./06-Linked-Lists/) | [📖 Read Notes](./06-Linked-Lists/README.md) |
 | 07 | Stack and Monotonic Stack | 8 | [View Solutions](./07-Stack/) | [📖 Read Notes](./07-Stack/README.md) |
 | 08 | Binary Search | 9 | [View Solutions](./08-Binary-Search/) | [📖 Read Notes](./08-Binary-Search/README.md) |
@@ -86,7 +86,7 @@
 </details>
 
 <details>
-<summary><b>05. Arrays and Strings (15 Problems)</b></summary>
+<summary><b>05. Arrays and Strings (16 Problems)</b></summary>
 
 | # | Problem | Solution |
 |---:|---|---|
@@ -103,6 +103,7 @@
 | 560 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | [💻 Code](./05-Arrays-and-Strings/0560-subarray-sum-equals-k/) |
 | 974 | [Subarray Sums Divisible By K](https://leetcode.com/problems/subarray-sums-divisible-by-k/) | [💻 Code](./05-Arrays-and-Strings/0974-subarray-sums-divisible-by-k/) |
 | 1094 | [Car Pooling](https://leetcode.com/problems/car-pooling/) | [💻 Code](./05-Arrays-and-Strings/1094-car-pooling/) |
+| 1796 | [Second Largest Digit In A String](https://leetcode.com/problems/second-largest-digit-in-a-string/) | [💻 Code](./05-Arrays-and-Strings/1796-second-largest-digit-in-a-string/) |
 | 2053 | [Kth Distinct String In An Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | [💻 Code](./05-Arrays-and-Strings/2053-kth-distinct-string-in-an-array/) |
 | 3964 | [Minimum Lights To Illuminate A Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | [💻 Code](./05-Arrays-and-Strings/3964-minimum-lights-to-illuminate-a-road/) |
 
@@ -299,7 +300,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0133-clone-graph](https://github.com/prudhvisai26/Leetcode_problems/tree/master/13-Graphs-BFS-and-DFS/0133-clone-graph) |
 | [0347-top-k-frequent-elements](https://github.com/prudhvisai26/Leetcode_problems/tree/master/17-Heap-and-Priority-Queue/0347-top-k-frequent-elements) |
 | [0380-insert-delete-getrandom-o1](./22-Design/0380-insert-delete-getrandom-o1) |
-| [1796-second-largest-digit-in-a-string](https://github.com/prudhvisai26/Leetcode_problems/tree/master/1796-second-largest-digit-in-a-string) |
+| [1796-second-largest-digit-in-a-string](https://github.com/prudhvisai26/Leetcode_problems/tree/master/05-Arrays-and-Strings/1796-second-largest-digit-in-a-string) |
 ## String
 |  |
 | ------- |
@@ -312,7 +313,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0208-implement-trie-prefix-tree](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/0211-design-add-and-search-words-data-structure) |
 | [1268-search-suggestions-system](https://github.com/prudhvisai26/Leetcode_problems/tree/master/12-Tries/1268-search-suggestions-system) |
-| [1796-second-largest-digit-in-a-string](https://github.com/prudhvisai26/Leetcode_problems/tree/master/1796-second-largest-digit-in-a-string) |
+| [1796-second-largest-digit-in-a-string](https://github.com/prudhvisai26/Leetcode_problems/tree/master/05-Arrays-and-Strings/1796-second-largest-digit-in-a-string) |
 ## Sliding Window
 |  |
 | ------- |
