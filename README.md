@@ -2,7 +2,7 @@
 
 ## 📊 DSA Progress Tracker
 
-**Total Problems Solved: 83**
+**Total Problems Solved: 84**
 
 | Pattern | Topic | Problems Solved | Solutions | Notes |
 |---|---|---:|---|---|
@@ -22,7 +22,7 @@
 | 14 | Topological Sort | 3 | [View Solutions](./14-Topological-Sort/) | [📖 Read Notes](./14-Topological-Sort/README.md) |
 | 15 | Union Find | 0 | [View Solutions](./15-Union-Find/) | Coming Soon |
 | 16 | Shortest Path and Minimum Spanning Tree | 0 | [View Solutions](./16-Shortest-Path-and-MST/) | Coming Soon |
-| 17 | Heap and Priority Queue | 3 | [View Solutions](./17-Heap-and-Priority-Queue/) | Coming Soon |
+| 17 | Heap and Priority Queue | 4 | [View Solutions](./17-Heap-and-Priority-Queue/) | Coming Soon |
 | 18 | Backtracking | 0 | [View Solutions](./18-Backtracking/) | Coming Soon |
 | 19 | Dynamic Programming | 0 | [View Solutions](./19-Dynamic-Programming/) | Coming Soon |
 | 20 | Greedy | 0 | [View Solutions](./20-Greedy/) | Coming Soon |
@@ -223,10 +223,11 @@
 </details>
 
 <details>
-<summary><b>17. Heap and Priority Queue (3 Problems)</b></summary>
+<summary><b>17. Heap and Priority Queue (4 Problems)</b></summary>
 
 | # | Problem | Solution |
 |---:|---|---|
+| 23 | [Merge K Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | [💻 Code](./17-Heap-and-Priority-Queue/0023-merge-k-sorted-lists/) |
 | 215 | [Kth Largest Element In An Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | [💻 Code](./17-Heap-and-Priority-Queue/0215-kth-largest-element-in-an-array/) |
 | 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | [💻 Code](./17-Heap-and-Priority-Queue/0347-top-k-frequent-elements/) |
 | 973 | [K Closest Points To Origin](https://leetcode.com/problems/k-closest-points-to-origin/) | [💻 Code](./17-Heap-and-Priority-Queue/0973-k-closest-points-to-origin/) |
@@ -420,7 +421,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0142-linked-list-cycle-ii](./03-Fast-and-Slow-Pointers/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](./03-Fast-and-Slow-Pointers/0143-reorder-list) |
 | [0622-design-circular-queue](https://github.com/prudhvisai26/Leetcode_problems/tree/master/09-Queue-and-Deque/0622-design-circular-queue) |
-| [0023-merge-k-sorted-lists](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0023-merge-k-sorted-lists) |
+| [0023-merge-k-sorted-lists](https://github.com/prudhvisai26/Leetcode_problems/tree/master/17-Heap-and-Priority-Queue/0023-merge-k-sorted-lists) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -493,7 +494,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0215-kth-largest-element-in-an-array](https://github.com/prudhvisai26/Leetcode_problems/tree/master/17-Heap-and-Priority-Queue/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/prudhvisai26/Leetcode_problems/tree/master/17-Heap-and-Priority-Queue/0347-top-k-frequent-elements) |
 | [0973-k-closest-points-to-origin](https://github.com/prudhvisai26/Leetcode_problems/tree/master/17-Heap-and-Priority-Queue/0973-k-closest-points-to-origin) |
-| [0023-merge-k-sorted-lists](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0023-merge-k-sorted-lists) |
+| [0023-merge-k-sorted-lists](https://github.com/prudhvisai26/Leetcode_problems/tree/master/17-Heap-and-Priority-Queue/0023-merge-k-sorted-lists) |
 ## Ordered Set
 |  |
 | ------- |
@@ -612,7 +613,7 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 | [0215-kth-largest-element-in-an-array](https://github.com/prudhvisai26/Leetcode_problems/tree/master/17-Heap-and-Priority-Queue/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/prudhvisai26/Leetcode_problems/tree/master/17-Heap-and-Priority-Queue/0347-top-k-frequent-elements) |
 | [0973-k-closest-points-to-origin](https://github.com/prudhvisai26/Leetcode_problems/tree/master/17-Heap-and-Priority-Queue/0973-k-closest-points-to-origin) |
-| [0023-merge-k-sorted-lists](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0023-merge-k-sorted-lists) |
+| [0023-merge-k-sorted-lists](https://github.com/prudhvisai26/Leetcode_problems/tree/master/17-Heap-and-Priority-Queue/0023-merge-k-sorted-lists) |
 ## Quickselect
 |  |
 | ------- |
@@ -634,9 +635,9 @@ Automatically synchronized using [LeetHub v2](https://github.com/arunbhardwaj/Le
 ## Merge Sort
 |  |
 | ------- |
-| [0023-merge-k-sorted-lists](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0023-merge-k-sorted-lists) |
+| [0023-merge-k-sorted-lists](https://github.com/prudhvisai26/Leetcode_problems/tree/master/17-Heap-and-Priority-Queue/0023-merge-k-sorted-lists) |
 ## Tournament Sort
 |  |
 | ------- |
-| [0023-merge-k-sorted-lists](https://github.com/prudhvisai26/Leetcode_problems/tree/master/0023-merge-k-sorted-lists) |
+| [0023-merge-k-sorted-lists](https://github.com/prudhvisai26/Leetcode_problems/tree/master/17-Heap-and-Priority-Queue/0023-merge-k-sorted-lists) |
 <!---LeetCode Topics End-->
